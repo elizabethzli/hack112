@@ -1,0 +1,2353 @@
+location_name,race_group,year_id,val
+Alabama,Black,1999,30.61592998
+Alabama,Black,2000,21.60956627
+Alabama,Black,2001,20.86625809
+Alabama,Black,2002,26.24607193
+Alabama,Black,2003,33.33604614
+Alabama,Black,2004,38.13290405
+Alabama,Black,2005,39.67449862
+Alabama,Black,2006,38.58906345
+Alabama,Black,2007,36.21289088
+Alabama,Black,2008,33.55762649
+Alabama,Black,2009,33.00966934
+Alabama,Black,2010,34.40891382
+Alabama,Black,2011,36.74586852
+Alabama,Black,2012,39.66893914
+Alabama,Black,2013,43.85573046
+Alabama,Black,2014,50.18854853
+Alabama,Black,2015,61.18521927
+Alabama,Black,2016,80.15670751
+Alabama,Black,2017,101.0259615
+Alabama,Black,2018,101.5134622
+Alabama,Black,2019,78.16197372
+Alaska,Black,1999,10.27329398
+Alaska,Black,2000,9.37758237
+Alaska,Black,2001,10.48581625
+Alaska,Black,2002,13.81096662
+Alaska,Black,2003,17.21729831
+Alaska,Black,2004,19.17900281
+Alaska,Black,2005,19.50913817
+Alaska,Black,2006,18.63859437
+Alaska,Black,2007,17.1710909
+Alaska,Black,2008,15.62138997
+Alaska,Black,2009,14.95180956
+Alaska,Black,2010,15.12983012
+Alaska,Black,2011,15.67487209
+Alaska,Black,2012,15.88403812
+Alaska,Black,2013,15.79163766
+Alaska,Black,2014,15.68210959
+Alaska,Black,2015,16.35361338
+Alaska,Black,2016,18.10525695
+Alaska,Black,2017,21.46550929
+Alaska,Black,2018,27.13134028
+Alaska,Black,2019,33.08788115
+Arizona,Black,1999,22.98310513
+Arizona,Black,2000,31.1803805
+Arizona,Black,2001,35.39504832
+Arizona,Black,2002,33.92623496
+Arizona,Black,2003,29.78026378
+Arizona,Black,2004,26.74144396
+Arizona,Black,2005,25.26872929
+Arizona,Black,2006,25.22785969
+Arizona,Black,2007,26.89370611
+Arizona,Black,2008,30.66911611
+Arizona,Black,2009,34.96560624
+Arizona,Black,2010,38.45830397
+Arizona,Black,2011,39.70978613
+Arizona,Black,2012,40.20407538
+Arizona,Black,2013,41.47641294
+Arizona,Black,2014,44.22525233
+Arizona,Black,2015,47.10278911
+Arizona,Black,2016,48.88194432
+Arizona,Black,2017,53.75300839
+Arizona,Black,2018,74.84127566
+Arizona,Black,2019,122.8533615
+Arkansas,Black,1999,42.17565877
+Arkansas,Black,2000,36.86332631
+Arkansas,Black,2001,36.12238776
+Arkansas,Black,2002,38.50405887
+Arkansas,Black,2003,40.14298399
+Arkansas,Black,2004,39.58738898
+Arkansas,Black,2005,37.41884299
+Arkansas,Black,2006,37.65916832
+Arkansas,Black,2007,42.7799758
+Arkansas,Black,2008,54.62314521
+Arkansas,Black,2009,68.43019772
+Arkansas,Black,2010,80.18287367
+Arkansas,Black,2011,86.07134299
+Arkansas,Black,2012,88.92440778
+Arkansas,Black,2013,90.34395063
+Arkansas,Black,2014,90.3338321
+Arkansas,Black,2015,88.98007857
+Arkansas,Black,2016,87.21681594
+Arkansas,Black,2017,86.34992752
+Arkansas,Black,2018,88.04024023
+Arkansas,Black,2019,88.90109102
+California,Black,1999,32.5463122
+California,Black,2000,25.02610266
+California,Black,2001,26.37690696
+California,Black,2002,38.5563199
+California,Black,2003,55.49042128
+California,Black,2004,67.44852053
+California,Black,2005,70.50682303
+California,Black,2006,67.58468939
+California,Black,2007,61.48955424
+California,Black,2008,54.22922472
+California,Black,2009,51.05615883
+California,Black,2010,52.0374231
+California,Black,2011,55.39824813
+California,Black,2012,57.77251394
+California,Black,2013,59.56081954
+California,Black,2014,61.51830226
+California,Black,2015,64.07439167
+California,Black,2016,66.53395165
+California,Black,2017,66.62180135
+California,Black,2018,61.84403912
+California,Black,2019,48.99055371
+Colorado,Black,1999,22.76594549
+Colorado,Black,2000,29.57163679
+Colorado,Black,2001,34.73101654
+Colorado,Black,2002,36.81537027
+Colorado,Black,2003,35.58738866
+Colorado,Black,2004,33.47146087
+Colorado,Black,2005,31.21275594
+Colorado,Black,2006,28.93662903
+Colorado,Black,2007,26.95235703
+Colorado,Black,2008,25.58519127
+Colorado,Black,2009,26.01043849
+Colorado,Black,2010,28.38769631
+Colorado,Black,2011,32.21510274
+Colorado,Black,2012,36.45706057
+Colorado,Black,2013,41.51546069
+Colorado,Black,2014,48.10024967
+Colorado,Black,2015,57.41279739
+Colorado,Black,2016,70.50936604
+Colorado,Black,2017,77.08895333
+Colorado,Black,2018,59.16651808
+Colorado,Black,2019,29.43045472
+Connecticut,Black,1999,16.32025065
+Connecticut,Black,2000,24.97956037
+Connecticut,Black,2001,29.44801245
+Connecticut,Black,2002,27.04014676
+Connecticut,Black,2003,24.71907926
+Connecticut,Black,2004,26.47989356
+Connecticut,Black,2005,33.00293208
+Connecticut,Black,2006,38.85741337
+Connecticut,Black,2007,40.70147588
+Connecticut,Black,2008,38.76112784
+Connecticut,Black,2009,38.22417175
+Connecticut,Black,2010,39.61719636
+Connecticut,Black,2011,41.18806579
+Connecticut,Black,2012,41.42362021
+Connecticut,Black,2013,41.6055615
+Connecticut,Black,2014,42.4118048
+Connecticut,Black,2015,44.16424276
+Connecticut,Black,2016,46.55760059
+Connecticut,Black,2017,48.42226506
+Connecticut,Black,2018,49.4697902
+Connecticut,Black,2019,50.55092396
+Delaware,Black,1999,26.58836418
+Delaware,Black,2000,26.45400718
+Delaware,Black,2001,26.74264627
+Delaware,Black,2002,28.79638487
+Delaware,Black,2003,31.31775881
+Delaware,Black,2004,32.91303076
+Delaware,Black,2005,33.05829135
+Delaware,Black,2006,32.89452114
+Delaware,Black,2007,33.63700809
+Delaware,Black,2008,35.61450389
+Delaware,Black,2009,37.75301956
+Delaware,Black,2010,39.46120388
+Delaware,Black,2011,40.28868195
+Delaware,Black,2012,42.19418899
+Delaware,Black,2013,45.68042469
+Delaware,Black,2014,49.6766493
+Delaware,Black,2015,51.86983037
+Delaware,Black,2016,52.70587826
+Delaware,Black,2017,53.34005488
+Delaware,Black,2018,55.34015795
+Delaware,Black,2019,56.93410285
+District of Columbia,Black,1999,64.42373137
+District of Columbia,Black,2000,55.57026667
+District of Columbia,Black,2001,56.46266762
+District of Columbia,Black,2002,65.33448795
+District of Columbia,Black,2003,76.06020313
+District of Columbia,Black,2004,86.06230782
+District of Columbia,Black,2005,96.17030117
+District of Columbia,Black,2006,102.5688293
+District of Columbia,Black,2007,103.3627986
+District of Columbia,Black,2008,98.48469674
+District of Columbia,Black,2009,94.17649155
+District of Columbia,Black,2010,92.41219478
+District of Columbia,Black,2011,92.47482569
+District of Columbia,Black,2012,93.35016902
+District of Columbia,Black,2013,94.01863166
+District of Columbia,Black,2014,91.75475707
+District of Columbia,Black,2015,85.65120174
+District of Columbia,Black,2016,78.83235779
+District of Columbia,Black,2017,77.07420882
+District of Columbia,Black,2018,87.01218588
+District of Columbia,Black,2019,107.4220279
+Florida,Black,1999,32.49373286
+Florida,Black,2000,28.60161482
+Florida,Black,2001,29.04090958
+Florida,Black,2002,33.05691142
+Florida,Black,2003,37.82900484
+Florida,Black,2004,42.15954282
+Florida,Black,2005,46.2178434
+Florida,Black,2006,47.97562801
+Florida,Black,2007,46.96346028
+Florida,Black,2008,44.03955528
+Florida,Black,2009,44.48261094
+Florida,Black,2010,49.30280948
+Florida,Black,2011,57.18480645
+Florida,Black,2012,61.53422929
+Florida,Black,2013,61.00955054
+Florida,Black,2014,56.43759011
+Florida,Black,2015,51.20579791
+Florida,Black,2016,46.13328898
+Florida,Black,2017,44.00700251
+Florida,Black,2018,49.93297562
+Florida,Black,2019,66.35067642
+Georgia,Black,1999,40.89257412
+Georgia,Black,2000,43.3230767
+Georgia,Black,2001,47.21709296
+Georgia,Black,2002,50.83211518
+Georgia,Black,2003,51.48039366
+Georgia,Black,2004,49.49552794
+Georgia,Black,2005,45.92865505
+Georgia,Black,2006,43.5424653
+Georgia,Black,2007,43.7172922
+Georgia,Black,2008,46.71217889
+Georgia,Black,2009,51.73648039
+Georgia,Black,2010,58.11785823
+Georgia,Black,2011,64.64188371
+Georgia,Black,2012,73.11793793
+Georgia,Black,2013,85.67728476
+Georgia,Black,2014,100.4434155
+Georgia,Black,2015,106.6851606
+Georgia,Black,2016,102.6687522
+Georgia,Black,2017,95.22165421
+Georgia,Black,2018,95.35023656
+Georgia,Black,2019,100.903138
+Hawaii,Black,1999,2.195938416
+Hawaii,Black,2000,1.868985658
+Hawaii,Black,2001,2.023352832
+Hawaii,Black,2002,2.627376204
+Hawaii,Black,2003,3.238379444
+Hawaii,Black,2004,3.607755787
+Hawaii,Black,2005,3.767416194
+Hawaii,Black,2006,3.790902684
+Hawaii,Black,2007,3.659689028
+Hawaii,Black,2008,3.359429583
+Hawaii,Black,2009,3.1278654
+Hawaii,Black,2010,3.067079733
+Hawaii,Black,2011,3.164139083
+Hawaii,Black,2012,3.270291956
+Hawaii,Black,2013,3.308575885
+Hawaii,Black,2014,3.255800099
+Hawaii,Black,2015,3.302471166
+Hawaii,Black,2016,3.600210817
+Hawaii,Black,2017,4.150809044
+Hawaii,Black,2018,4.418682932
+Hawaii,Black,2019,3.601544627
+Idaho,Black,1999,51.89958933
+Idaho,Black,2000,54.3067244
+Idaho,Black,2001,58.49375982
+Idaho,Black,2002,75.7258316
+Idaho,Black,2003,99.91531986
+Idaho,Black,2004,116.8724937
+Idaho,Black,2005,116.7842785
+Idaho,Black,2006,105.9863508
+Idaho,Black,2007,92.89447402
+Idaho,Black,2008,81.7068753
+Idaho,Black,2009,77.70822389
+Idaho,Black,2010,80.72864869
+Idaho,Black,2011,88.06673769
+Idaho,Black,2012,90.67186276
+Idaho,Black,2013,86.02400825
+Idaho,Black,2014,76.81523867
+Idaho,Black,2015,72.88468551
+Idaho,Black,2016,76.89151112
+Idaho,Black,2017,86.85321414
+Idaho,Black,2018,90.2627538
+Idaho,Black,2019,74.15048677
+Illinois,Black,1999,24.22345959
+Illinois,Black,2000,28.18757728
+Illinois,Black,2001,31.58523044
+Illinois,Black,2002,33.49993557
+Illinois,Black,2003,33.54261309
+Illinois,Black,2004,35.17551756
+Illinois,Black,2005,39.70950705
+Illinois,Black,2006,44.23549257
+Illinois,Black,2007,48.04251117
+Illinois,Black,2008,51.43209982
+Illinois,Black,2009,53.70230834
+Illinois,Black,2010,54.08061758
+Illinois,Black,2011,52.13393712
+Illinois,Black,2012,51.00439194
+Illinois,Black,2013,51.62828215
+Illinois,Black,2014,53.68352742
+Illinois,Black,2015,55.72524896
+Illinois,Black,2016,57.92759575
+Illinois,Black,2017,54.997895
+Illinois,Black,2018,40.66976958
+Illinois,Black,2019,21.82824272
+Indiana,Black,1999,19.3951838
+Indiana,Black,2000,14.43447492
+Indiana,Black,2001,12.9627962
+Indiana,Black,2002,13.5248778
+Indiana,Black,2003,14.13757682
+Indiana,Black,2004,15.30463562
+Indiana,Black,2005,17.85967711
+Indiana,Black,2006,20.98042514
+Indiana,Black,2007,24.45410885
+Indiana,Black,2008,28.49734676
+Indiana,Black,2009,34.1198137
+Indiana,Black,2010,41.9570437
+Indiana,Black,2011,51.33362719
+Indiana,Black,2012,58.92795034
+Indiana,Black,2013,64.00787437
+Indiana,Black,2014,66.87286937
+Indiana,Black,2015,68.6709711
+Indiana,Black,2016,68.94007819
+Indiana,Black,2017,65.0719694
+Indiana,Black,2018,54.98043427
+Indiana,Black,2019,39.16820045
+Iowa,Black,1999,25.95852602
+Iowa,Black,2000,24.99090607
+Iowa,Black,2001,28.16617867
+Iowa,Black,2002,35.98386941
+Iowa,Black,2003,41.96671672
+Iowa,Black,2004,44.27503944
+Iowa,Black,2005,44.22969598
+Iowa,Black,2006,42.76107021
+Iowa,Black,2007,40.92461052
+Iowa,Black,2008,39.54249515
+Iowa,Black,2009,41.83897355
+Iowa,Black,2010,48.71219297
+Iowa,Black,2011,58.85643138
+Iowa,Black,2012,63.23091151
+Iowa,Black,2013,59.99859736
+Iowa,Black,2014,52.48292814
+Iowa,Black,2015,47.42047622
+Iowa,Black,2016,45.1620965
+Iowa,Black,2017,42.97370712
+Iowa,Black,2018,36.13125061
+Iowa,Black,2019,24.29513443
+Kansas,Black,1999,26.71035964
+Kansas,Black,2000,22.95621119
+Kansas,Black,2001,24.08385597
+Kansas,Black,2002,30.83876562
+Kansas,Black,2003,37.9482321
+Kansas,Black,2004,42.83213799
+Kansas,Black,2005,45.59750322
+Kansas,Black,2006,45.92694054
+Kansas,Black,2007,44.7828819
+Kansas,Black,2008,43.13193474
+Kansas,Black,2009,43.17648749
+Kansas,Black,2010,45.15950792
+Kansas,Black,2011,48.42157689
+Kansas,Black,2012,52.65228204
+Kansas,Black,2013,58.37805516
+Kansas,Black,2014,64.58831999
+Kansas,Black,2015,67.29897224
+Kansas,Black,2016,65.86872193
+Kansas,Black,2017,65.06708044
+Kansas,Black,2018,73.98442796
+Kansas,Black,2019,91.83357642
+Kentucky,Black,1999,36.01303997
+Kentucky,Black,2000,34.34302856
+Kentucky,Black,2001,36.20644003
+Kentucky,Black,2002,41.95850047
+Kentucky,Black,2003,47.67740793
+Kentucky,Black,2004,50.09592617
+Kentucky,Black,2005,48.39512569
+Kentucky,Black,2006,45.03373527
+Kentucky,Black,2007,42.31788135
+Kentucky,Black,2008,41.17253049
+Kentucky,Black,2009,42.93029531
+Kentucky,Black,2010,47.42738395
+Kentucky,Black,2011,53.31866189
+Kentucky,Black,2012,58.60790627
+Kentucky,Black,2013,63.55678187
+Kentucky,Black,2014,67.8229649
+Kentucky,Black,2015,70.75263398
+Kentucky,Black,2016,72.59684212
+Kentucky,Black,2017,73.72297822
+Kentucky,Black,2018,75.24759178
+Kentucky,Black,2019,75.02502898
+Louisiana,Black,1999,33.31648333
+Louisiana,Black,2000,25.75044517
+Louisiana,Black,2001,25.24012986
+Louisiana,Black,2002,31.71031472
+Louisiana,Black,2003,40.53877313
+Louisiana,Black,2004,45.88908656
+Louisiana,Black,2005,45.32423273
+Louisiana,Black,2006,39.43117264
+Louisiana,Black,2007,31.19448873
+Louisiana,Black,2008,23.63971776
+Louisiana,Black,2009,22.80677773
+Louisiana,Black,2010,29.36719528
+Louisiana,Black,2011,46.24521491
+Louisiana,Black,2012,67.97833727
+Louisiana,Black,2013,91.63631059
+Louisiana,Black,2014,112.0128792
+Louisiana,Black,2015,120.0020047
+Louisiana,Black,2016,113.3938739
+Louisiana,Black,2017,99.00437749
+Louisiana,Black,2018,85.93488293
+Louisiana,Black,2019,71.15699722
+Maine,Black,1999,28.12391554
+Maine,Black,2000,29.30775346
+Maine,Black,2001,29.99199091
+Maine,Black,2002,32.41576048
+Maine,Black,2003,35.59053773
+Maine,Black,2004,37.78915086
+Maine,Black,2005,37.9604181
+Maine,Black,2006,36.85462364
+Maine,Black,2007,36.23514332
+Maine,Black,2008,37.0715547
+Maine,Black,2009,39.42541473
+Maine,Black,2010,42.11549986
+Maine,Black,2011,42.75806404
+Maine,Black,2012,41.95659861
+Maine,Black,2013,42.20245479
+Maine,Black,2014,44.39384553
+Maine,Black,2015,46.3969807
+Maine,Black,2016,45.68831433
+Maine,Black,2017,42.80422295
+Maine,Black,2018,45.00653752
+Maine,Black,2019,59.70718204
+Maryland,Black,1999,29.03555553
+Maryland,Black,2000,28.38296287
+Maryland,Black,2001,30.51851794
+Maryland,Black,2002,36.00564308
+Maryland,Black,2003,41.80177268
+Maryland,Black,2004,45.41886527
+Maryland,Black,2005,46.26616455
+Maryland,Black,2006,45.63980686
+Maryland,Black,2007,44.91402167
+Maryland,Black,2008,44.60664388
+Maryland,Black,2009,45.97192798
+Maryland,Black,2010,48.94039668
+Maryland,Black,2011,52.1538782
+Maryland,Black,2012,53.84788219
+Maryland,Black,2013,54.23884282
+Maryland,Black,2014,53.48046803
+Maryland,Black,2015,52.54381272
+Maryland,Black,2016,51.96088543
+Maryland,Black,2017,52.49512947
+Maryland,Black,2018,55.74305072
+Maryland,Black,2019,60.65364045
+Massachusetts,Black,1999,8.586673608
+Massachusetts,Black,2000,9.097598837
+Massachusetts,Black,2001,10.55422823
+Massachusetts,Black,2002,13.70952847
+Massachusetts,Black,2003,17.82567742
+Massachusetts,Black,2004,21.87548086
+Massachusetts,Black,2005,25.24663931
+Massachusetts,Black,2006,26.41465304
+Massachusetts,Black,2007,25.10285633
+Massachusetts,Black,2008,21.98436579
+Massachusetts,Black,2009,19.33423552
+Massachusetts,Black,2010,17.2566381
+Massachusetts,Black,2011,15.43707295
+Massachusetts,Black,2012,15.18828277
+Massachusetts,Black,2013,17.13825576
+Massachusetts,Black,2014,21.01490198
+Massachusetts,Black,2015,23.67011971
+Massachusetts,Black,2016,24.25699235
+Massachusetts,Black,2017,23.53436097
+Massachusetts,Black,2018,23.37317622
+Massachusetts,Black,2019,23.56914154
+Michigan,Black,1999,28.05204031
+Michigan,Black,2000,18.65534528
+Michigan,Black,2001,21.00317883
+Michigan,Black,2002,38.03397705
+Michigan,Black,2003,63.52958418
+Michigan,Black,2004,80.07252533
+Michigan,Black,2005,80.74990161
+Michigan,Black,2006,75.64392799
+Michigan,Black,2007,69.50806544
+Michigan,Black,2008,62.76258279
+Michigan,Black,2009,59.45964297
+Michigan,Black,2010,60.3910557
+Michigan,Black,2011,64.13190115
+Michigan,Black,2012,65.13191457
+Michigan,Black,2013,62.97711892
+Michigan,Black,2014,58.79183804
+Michigan,Black,2015,55.12530789
+Michigan,Black,2016,52.04651176
+Michigan,Black,2017,50.61102911
+Michigan,Black,2018,52.8388482
+Michigan,Black,2019,55.40846288
+Midwest Census Region,Black,1999,25.62776513
+Midwest Census Region,Black,2000,22.39492861
+Midwest Census Region,Black,2001,23.85622486
+Midwest Census Region,Black,2002,29.78975167
+Midwest Census Region,Black,2003,36.69267997
+Midwest Census Region,Black,2004,41.80049814
+Midwest Census Region,Black,2005,44.51033187
+Midwest Census Region,Black,2006,45.59406685
+Midwest Census Region,Black,2007,46.01997729
+Midwest Census Region,Black,2008,46.4680943
+Midwest Census Region,Black,2009,48.17475008
+Midwest Census Region,Black,2010,50.85616747
+Midwest Census Region,Black,2011,53.50834575
+Midwest Census Region,Black,2012,55.23753802
+Midwest Census Region,Black,2013,56.55358665
+Midwest Census Region,Black,2014,57.63134122
+Midwest Census Region,Black,2015,57.57876642
+Midwest Census Region,Black,2016,56.15481307
+Midwest Census Region,Black,2017,52.95617257
+Midwest Census Region,Black,2018,48.2090545
+Midwest Census Region,Black,2019,42.22573144
+Minnesota,Black,1999,15.34517055
+Minnesota,Black,2000,14.48340213
+Minnesota,Black,2001,15.84793593
+Minnesota,Black,2002,19.41788622
+Minnesota,Black,2003,22.13468977
+Minnesota,Black,2004,23.73496826
+Minnesota,Black,2005,25.05607013
+Minnesota,Black,2006,26.04502694
+Minnesota,Black,2007,26.92501338
+Minnesota,Black,2008,27.87292917
+Minnesota,Black,2009,29.42793097
+Minnesota,Black,2010,31.32419361
+Minnesota,Black,2011,32.49204928
+Minnesota,Black,2012,32.13404634
+Minnesota,Black,2013,31.04646646
+Minnesota,Black,2014,30.03216052
+Minnesota,Black,2015,29.61397655
+Minnesota,Black,2016,29.61992986
+Minnesota,Black,2017,29.44332835
+Minnesota,Black,2018,28.44600659
+Minnesota,Black,2019,25.01193919
+Mississippi,Black,1999,34.21399649
+Mississippi,Black,2000,36.15681722
+Mississippi,Black,2001,39.18685517
+Mississippi,Black,2002,42.04330667
+Mississippi,Black,2003,44.18338979
+Mississippi,Black,2004,46.84704314
+Mississippi,Black,2005,50.5492412
+Mississippi,Black,2006,51.91447667
+Mississippi,Black,2007,50.59662837
+Mississippi,Black,2008,48.12947221
+Mississippi,Black,2009,49.5937879
+Mississippi,Black,2010,55.18364417
+Mississippi,Black,2011,61.90480281
+Mississippi,Black,2012,61.41944727
+Mississippi,Black,2013,54.26053283
+Mississippi,Black,2014,45.69245883
+Mississippi,Black,2015,43.19017461
+Mississippi,Black,2016,46.19461405
+Mississippi,Black,2017,54.59021262
+Mississippi,Black,2018,70.22530528
+Mississippi,Black,2019,97.23292168
+Missouri,Black,1999,29.85734604
+Missouri,Black,2000,28.36699339
+Missouri,Black,2001,29.99986066
+Missouri,Black,2002,34.26254276
+Missouri,Black,2003,37.67935907
+Missouri,Black,2004,41.83116429
+Missouri,Black,2005,48.42844774
+Missouri,Black,2006,51.52921011
+Missouri,Black,2007,49.08942521
+Missouri,Black,2008,43.39821216
+Missouri,Black,2009,42.40115925
+Missouri,Black,2010,46.81521906
+Missouri,Black,2011,55.85018339
+Missouri,Black,2012,66.74158641
+Missouri,Black,2013,80.92881359
+Missouri,Black,2014,97.37814834
+Missouri,Black,2015,104.9037995
+Missouri,Black,2016,99.36044316
+Missouri,Black,2017,82.40559785
+Missouri,Black,2018,60.99720919
+Missouri,Black,2019,38.11530379
+Montana,Black,1999,42.81159932
+Montana,Black,2000,43.78780433
+Montana,Black,2001,48.30098932
+Montana,Black,2002,59.80771844
+Montana,Black,2003,70.554796
+Montana,Black,2004,75.09796471
+Montana,Black,2005,73.48590412
+Montana,Black,2006,68.1261597
+Montana,Black,2007,62.20799929
+Montana,Black,2008,58.09662074
+Montana,Black,2009,59.09678229
+Montana,Black,2010,64.10232827
+Montana,Black,2011,69.86128472
+Montana,Black,2012,72.30129918
+Montana,Black,2013,71.50177365
+Montana,Black,2014,69.30533769
+Montana,Black,2015,70.44042464
+Montana,Black,2016,76.75483822
+Montana,Black,2017,86.33520517
+Montana,Black,2018,94.12998742
+Montana,Black,2019,95.3393767
+National,Black,1999,31.43060339
+National,Black,2000,28.49250417
+National,Black,2001,29.99951025
+National,Black,2002,35.66400134
+National,Black,2003,42.06879943
+National,Black,2004,46.36857696
+National,Black,2005,47.90422822
+National,Black,2006,47.84130388
+National,Black,2007,47.52540656
+National,Black,2008,47.82935462
+National,Black,2009,49.88579935
+National,Black,2010,53.31115904
+National,Black,2011,57.25216944
+National,Black,2012,61.10684263
+National,Black,2013,65.35981687
+National,Black,2014,69.64882709
+National,Black,2015,71.22633902
+National,Black,2016,69.63712947
+National,Black,2017,66.84677242
+National,Black,2018,66.16058112
+National,Black,2019,67.63021141
+Nebraska,Black,1999,24.72856013
+Nebraska,Black,2000,21.10196984
+Nebraska,Black,2001,21.67530599
+Nebraska,Black,2002,26.21941113
+Nebraska,Black,2003,30.62252282
+Nebraska,Black,2004,34.17217286
+Nebraska,Black,2005,37.62835607
+Nebraska,Black,2006,39.97406366
+Nebraska,Black,2007,41.51047853
+Nebraska,Black,2008,42.82471638
+Nebraska,Black,2009,44.33751126
+Nebraska,Black,2010,45.39724338
+Nebraska,Black,2011,44.87574632
+Nebraska,Black,2012,43.84003665
+Nebraska,Black,2013,43.47791543
+Nebraska,Black,2014,44.293782
+Nebraska,Black,2015,45.75716112
+Nebraska,Black,2016,47.30276513
+Nebraska,Black,2017,46.22427353
+Nebraska,Black,2018,40.25497867
+Nebraska,Black,2019,30.09326686
+Nevada,Black,1999,19.33602075
+Nevada,Black,2000,29.4884697
+Nevada,Black,2001,36.72744855
+Nevada,Black,2002,38.64322447
+Nevada,Black,2003,37.03978148
+Nevada,Black,2004,35.1062457
+Nevada,Black,2005,33.12923165
+Nevada,Black,2006,31.35663636
+Nevada,Black,2007,30.43267254
+Nevada,Black,2008,30.68101939
+Nevada,Black,2009,30.99285499
+Nevada,Black,2010,30.47842707
+Nevada,Black,2011,28.32900478
+Nevada,Black,2012,25.54335391
+Nevada,Black,2013,22.93390584
+Nevada,Black,2014,21.42044941
+Nevada,Black,2015,22.56926053
+Nevada,Black,2016,26.81095492
+Nevada,Black,2017,32.45982925
+Nevada,Black,2018,34.33587752
+Nevada,Black,2019,29.60652245
+New Hampshire,Black,1999,12.16269215
+New Hampshire,Black,2000,11.73301055
+New Hampshire,Black,2001,12.37059354
+New Hampshire,Black,2002,14.34247544
+New Hampshire,Black,2003,17.04334822
+New Hampshire,Black,2004,19.95504634
+New Hampshire,Black,2005,22.66026052
+New Hampshire,Black,2006,24.91100191
+New Hampshire,Black,2007,27.04084515
+New Hampshire,Black,2008,29.0505165
+New Hampshire,Black,2009,29.89722175
+New Hampshire,Black,2010,29.28460031
+New Hampshire,Black,2011,27.36133674
+New Hampshire,Black,2012,27.14260241
+New Hampshire,Black,2013,29.12827054
+New Hampshire,Black,2014,31.91231831
+New Hampshire,Black,2015,31.98441756
+New Hampshire,Black,2016,29.71501414
+New Hampshire,Black,2017,27.70545637
+New Hampshire,Black,2018,28.97262457
+New Hampshire,Black,2019,33.19937917
+New Jersey,Black,1999,32.06441986
+New Jersey,Black,2000,30.52761081
+New Jersey,Black,2001,34.63831112
+New Jersey,Black,2002,46.98060997
+New Jersey,Black,2003,62.81051389
+New Jersey,Black,2004,74.47372719
+New Jersey,Black,2005,77.9342479
+New Jersey,Black,2006,76.7497519
+New Jersey,Black,2007,74.79754891
+New Jersey,Black,2008,74.03135942
+New Jersey,Black,2009,80.52204681
+New Jersey,Black,2010,96.04491935
+New Jersey,Black,2011,117.339714
+New Jersey,Black,2012,131.4389742
+New Jersey,Black,2013,138.9470507
+New Jersey,Black,2014,141.0748275
+New Jersey,Black,2015,136.5996161
+New Jersey,Black,2016,124.1836267
+New Jersey,Black,2017,110.7264736
+New Jersey,Black,2018,108.8643811
+New Jersey,Black,2019,119.6475462
+New Mexico,Black,1999,32.14139598
+New Mexico,Black,2000,26.38439527
+New Mexico,Black,2001,27.01700209
+New Mexico,Black,2002,34.79047417
+New Mexico,Black,2003,44.78165357
+New Mexico,Black,2004,52.50949989
+New Mexico,Black,2005,56.38483491
+New Mexico,Black,2006,56.67881561
+New Mexico,Black,2007,54.89173415
+New Mexico,Black,2008,52.55319168
+New Mexico,Black,2009,52.96980485
+New Mexico,Black,2010,56.30082577
+New Mexico,Black,2011,60.64928864
+New Mexico,Black,2012,62.07139311
+New Mexico,Black,2013,60.71719448
+New Mexico,Black,2014,58.84661208
+New Mexico,Black,2015,61.00830996
+New Mexico,Black,2016,67.09277645
+New Mexico,Black,2017,72.09301857
+New Mexico,Black,2018,69.19958191
+New Mexico,Black,2019,57.56695746
+New York,Black,1999,35.86626347
+New York,Black,2000,35.68177501
+New York,Black,2001,39.75067758
+New York,Black,2002,49.5379954
+New York,Black,2003,60.89876737
+New York,Black,2004,69.49650858
+New York,Black,2005,73.55185939
+New York,Black,2006,75.90967917
+New York,Black,2007,79.28816419
+New York,Black,2008,83.76450625
+New York,Black,2009,83.76561801
+New York,Black,2010,77.5113926
+New York,Black,2011,66.53161866
+New York,Black,2012,62.09549342
+New York,Black,2013,66.19351557
+New York,Black,2014,76.16290011
+New York,Black,2015,79.53527266
+New York,Black,2016,74.64191978
+New York,Black,2017,70.17417597
+New York,Black,2018,80.11188111
+New York,Black,2019,109.9093223
+North Carolina,Black,1999,30.09779892
+North Carolina,Black,2000,30.22269112
+North Carolina,Black,2001,32.6648134
+North Carolina,Black,2002,36.87745695
+North Carolina,Black,2003,39.6209818
+North Carolina,Black,2004,39.37469288
+North Carolina,Black,2005,36.4490774
+North Carolina,Black,2006,33.39029823
+North Carolina,Black,2007,31.67730801
+North Carolina,Black,2008,31.43223221
+North Carolina,Black,2009,31.18642678
+North Carolina,Black,2010,30.08551385
+North Carolina,Black,2011,28.36054766
+North Carolina,Black,2012,30.85442581
+North Carolina,Black,2013,40.19132258
+North Carolina,Black,2014,57.23928434
+North Carolina,Black,2015,68.79244208
+North Carolina,Black,2016,68.78102519
+North Carolina,Black,2017,63.33467098
+North Carolina,Black,2018,65.14411706
+North Carolina,Black,2019,73.99225192
+North Dakota,Black,1999,10.50027771
+North Dakota,Black,2000,10.74107376
+North Dakota,Black,2001,11.74652852
+North Dakota,Black,2002,14.75119889
+North Dakota,Black,2003,18.15538895
+North Dakota,Black,2004,21.05470172
+North Dakota,Black,2005,23.13805571
+North Dakota,Black,2006,23.64985126
+North Dakota,Black,2007,23.12433171
+North Dakota,Black,2008,22.28409832
+North Dakota,Black,2009,22.0242246
+North Dakota,Black,2010,22.05571359
+North Dakota,Black,2011,21.60891691
+North Dakota,Black,2012,20.49364116
+North Dakota,Black,2013,19.34299305
+North Dakota,Black,2014,18.3932721
+North Dakota,Black,2015,17.56307501
+North Dakota,Black,2016,17.31273738
+North Dakota,Black,2017,17.68175261
+North Dakota,Black,2018,17.06175379
+North Dakota,Black,2019,12.99444126
+Northeast Census Region,Black,1999,29.29012865
+Northeast Census Region,Black,2000,30.42427458
+Northeast Census Region,Black,2001,34.49031964
+Northeast Census Region,Black,2002,42.55015089
+Northeast Census Region,Black,2003,51.58332027
+Northeast Census Region,Black,2004,58.12275718
+Northeast Census Region,Black,2005,60.71828689
+Northeast Census Region,Black,2006,61.96469835
+Northeast Census Region,Black,2007,64.15126668
+Northeast Census Region,Black,2008,67.94328547
+Northeast Census Region,Black,2009,70.257625
+Northeast Census Region,Black,2010,69.46556658
+Northeast Census Region,Black,2011,65.88459278
+Northeast Census Region,Black,2012,65.17332942
+Northeast Census Region,Black,2013,68.60831518
+Northeast Census Region,Black,2014,74.74756873
+Northeast Census Region,Black,2015,76.31319656
+Northeast Census Region,Black,2016,72.17419172
+Northeast Census Region,Black,2017,67.92066025
+Northeast Census Region,Black,2018,72.8880546
+Northeast Census Region,Black,2019,89.48196797
+Ohio,Black,1999,29.33051241
+Ohio,Black,2000,21.11158929
+Ohio,Black,2001,20.12512974
+Ohio,Black,2002,23.98340301
+Ohio,Black,2003,27.50184461
+Ohio,Black,2004,29.47961345
+Ohio,Black,2005,30.88670038
+Ohio,Black,2006,32.8833182
+Ohio,Black,2007,36.63142025
+Ohio,Black,2008,42.77496487
+Ohio,Black,2009,49.12188233
+Ohio,Black,2010,54.14259914
+Ohio,Black,2011,56.32592122
+Ohio,Black,2012,56.81228135
+Ohio,Black,2013,56.74977675
+Ohio,Black,2014,56.26387809
+Ohio,Black,2015,54.22099714
+Ohio,Black,2016,50.55640068
+Ohio,Black,2017,48.35106164
+Ohio,Black,2018,52.42508864
+Ohio,Black,2019,59.66027758
+Oklahoma,Black,1999,37.82162699
+Oklahoma,Black,2000,31.74771122
+Oklahoma,Black,2001,31.67634738
+Oklahoma,Black,2002,37.18463351
+Oklahoma,Black,2003,43.77848282
+Oklahoma,Black,2004,47.97916823
+Oklahoma,Black,2005,49.28506862
+Oklahoma,Black,2006,49.73232483
+Oklahoma,Black,2007,50.78134093
+Oklahoma,Black,2008,52.64605934
+Oklahoma,Black,2009,55.69981452
+Oklahoma,Black,2010,59.93802533
+Oklahoma,Black,2011,64.45364007
+Oklahoma,Black,2012,69.39498882
+Oklahoma,Black,2013,75.25738696
+Oklahoma,Black,2014,79.85922868
+Oklahoma,Black,2015,78.4248524
+Oklahoma,Black,2016,72.25735421
+Oklahoma,Black,2017,65.80166242
+Oklahoma,Black,2018,63.27449074
+Oklahoma,Black,2019,61.06826302
+Oregon,Black,1999,17.45458531
+Oregon,Black,2000,18.91534782
+Oregon,Black,2001,21.24859115
+Oregon,Black,2002,23.93286192
+Oregon,Black,2003,25.72623473
+Oregon,Black,2004,27.77631818
+Oregon,Black,2005,30.98443822
+Oregon,Black,2006,32.97127811
+Oregon,Black,2007,32.60797109
+Oregon,Black,2008,30.33077477
+Oregon,Black,2009,28.41740123
+Oregon,Black,2010,27.05671408
+Oregon,Black,2011,25.70719588
+Oregon,Black,2012,24.61006358
+Oregon,Black,2013,23.93952321
+Oregon,Black,2014,24.07856291
+Oregon,Black,2015,26.45817464
+Oregon,Black,2016,32.32357335
+Oregon,Black,2017,39.52809343
+Oregon,Black,2018,39.02972962
+Oregon,Black,2019,27.61234517
+Pennsylvania,Black,1999,22.34873592
+Pennsylvania,Black,2000,27.41740908
+Pennsylvania,Black,2001,32.79320784
+Pennsylvania,Black,2002,38.2382413
+Pennsylvania,Black,2003,41.98149438
+Pennsylvania,Black,2004,43.28881755
+Pennsylvania,Black,2005,42.23466747
+Pennsylvania,Black,2006,42.96676165
+Pennsylvania,Black,2007,48.06051337
+Pennsylvania,Black,2008,58.2857378
+Pennsylvania,Black,2009,64.35665875
+Pennsylvania,Black,2010,61.60030565
+Pennsylvania,Black,2011,51.58727163
+Pennsylvania,Black,2012,46.30425796
+Pennsylvania,Black,2013,47.19121443
+Pennsylvania,Black,2014,52.58420237
+Pennsylvania,Black,2015,56.22730914
+Pennsylvania,Black,2016,57.08199515
+Pennsylvania,Black,2017,57.42097092
+Pennsylvania,Black,2018,62.3460957
+Pennsylvania,Black,2019,72.24026464
+Rhode Island,Black,1999,7.206614778
+Rhode Island,Black,2000,6.914646982
+Rhode Island,Black,2001,7.42264877
+Rhode Island,Black,2002,8.681490508
+Rhode Island,Black,2003,10.25990617
+Rhode Island,Black,2004,12.10879945
+Rhode Island,Black,2005,14.3765547
+Rhode Island,Black,2006,16.57712441
+Rhode Island,Black,2007,18.52111944
+Rhode Island,Black,2008,20.03569151
+Rhode Island,Black,2009,20.63781637
+Rhode Island,Black,2010,19.76839514
+Rhode Island,Black,2011,17.3742916
+Rhode Island,Black,2012,16.27487113
+Rhode Island,Black,2013,17.29832973
+Rhode Island,Black,2014,20.07465759
+Rhode Island,Black,2015,21.6800469
+Rhode Island,Black,2016,21.50520675
+Rhode Island,Black,2017,20.65435885
+Rhode Island,Black,2018,21.04969154
+Rhode Island,Black,2019,22.06316783
+South Census Region,Black,1999,34.49016873
+South Census Region,Black,2000,30.61429824
+South Census Region,Black,2001,31.29472215
+South Census Region,Black,2002,35.65903544
+South Census Region,Black,2003,40.41372467
+South Census Region,Black,2004,43.38122978
+South Census Region,Black,2005,44.30251138
+South Census Region,Black,2006,43.90027669
+South Census Region,Black,2007,43.2632943
+South Census Region,Black,2008,43.3034217
+South Census Region,Black,2009,45.92959232
+South Census Region,Black,2010,51.09488968
+South Census Region,Black,2011,57.81139047
+South Census Region,Black,2012,64.0623156
+South Census Region,Black,2013,70.07528267
+South Census Region,Black,2014,75.47862019
+South Census Region,Black,2015,77.55294484
+South Census Region,Black,2016,75.86703475
+South Census Region,Black,2017,72.84308678
+South Census Region,Black,2018,72.283453
+South Census Region,Black,2019,73.73101263
+South Carolina,Black,1999,36.81136795
+South Carolina,Black,2000,26.90755892
+South Carolina,Black,2001,24.73254527
+South Carolina,Black,2002,27.46750346
+South Carolina,Black,2003,31.53540414
+South Carolina,Black,2004,35.30651383
+South Carolina,Black,2005,38.90243335
+South Carolina,Black,2006,42.53595728
+South Carolina,Black,2007,47.39876552
+South Carolina,Black,2008,54.49113968
+South Carolina,Black,2009,62.22151182
+South Carolina,Black,2010,68.42561782
+South Carolina,Black,2011,70.80496021
+South Carolina,Black,2012,73.09683572
+South Carolina,Black,2013,77.35695139
+South Carolina,Black,2014,82.54391046
+South Carolina,Black,2015,83.31366292
+South Carolina,Black,2016,79.04627185
+South Carolina,Black,2017,73.20374835
+South Carolina,Black,2018,72.25651578
+South Carolina,Black,2019,74.92273474
+South Dakota,Black,1999,18.52582013
+South Dakota,Black,2000,17.54946269
+South Dakota,Black,2001,20.90420522
+South Dakota,Black,2002,28.10365731
+South Dakota,Black,2003,32.5086354
+South Dakota,Black,2004,33.13976774
+South Dakota,Black,2005,32.83903023
+South Dakota,Black,2006,32.9950567
+South Dakota,Black,2007,33.87380326
+South Dakota,Black,2008,35.33109275
+South Dakota,Black,2009,37.29763335
+South Dakota,Black,2010,39.6674679
+South Dakota,Black,2011,41.70781934
+South Dakota,Black,2012,42.82932855
+South Dakota,Black,2013,43.08728247
+South Dakota,Black,2014,42.46322591
+South Dakota,Black,2015,41.39604154
+South Dakota,Black,2016,40.19299017
+South Dakota,Black,2017,39.93262755
+South Dakota,Black,2018,42.33647167
+South Dakota,Black,2019,44.86791458
+Tennessee,Black,1999,34.90766875
+Tennessee,Black,2000,30.49631816
+Tennessee,Black,2001,30.45461184
+Tennessee,Black,2002,34.38578453
+Tennessee,Black,2003,38.81717609
+Tennessee,Black,2004,41.27550602
+Tennessee,Black,2005,41.14704152
+Tennessee,Black,2006,38.90740574
+Tennessee,Black,2007,36.10343958
+Tennessee,Black,2008,33.9599796
+Tennessee,Black,2009,35.5276993
+Tennessee,Black,2010,41.17040743
+Tennessee,Black,2011,49.73524709
+Tennessee,Black,2012,56.46441027
+Tennessee,Black,2013,60.93012053
+Tennessee,Black,2014,63.85871322
+Tennessee,Black,2015,66.97036936
+Tennessee,Black,2016,70.01308682
+Tennessee,Black,2017,72.23614979
+Tennessee,Black,2018,74.59292816
+Tennessee,Black,2019,76.28412865
+Texas,Black,1999,37.12712726
+Texas,Black,2000,28.44913661
+Texas,Black,2001,27.34679122
+Texas,Black,2002,33.09306286
+Texas,Black,2003,41.18224284
+Texas,Black,2004,47.23078218
+Texas,Black,2005,49.95840841
+Texas,Black,2006,51.36018616
+Texas,Black,2007,53.30840561
+Texas,Black,2008,56.59929932
+Texas,Black,2009,63.5429538
+Texas,Black,2010,74.92554023
+Texas,Black,2011,88.89402905
+Texas,Black,2012,99.00145556
+Texas,Black,2013,103.9427699
+Texas,Black,2014,103.3646607
+Texas,Black,2015,99.36904438
+Texas,Black,2016,93.931725
+Texas,Black,2017,85.78656756
+Texas,Black,2018,72.46441597
+Texas,Black,2019,54.36753188
+Utah,Black,1999,15.9484066
+Utah,Black,2000,12.98663073
+Utah,Black,2001,14.47823104
+Utah,Black,2002,19.75728967
+Utah,Black,2003,24.42626153
+Utah,Black,2004,25.96491888
+Utah,Black,2005,25.21697879
+Utah,Black,2006,23.5262682
+Utah,Black,2007,21.2768398
+Utah,Black,2008,18.76624684
+Utah,Black,2009,17.66410096
+Utah,Black,2010,18.11020211
+Utah,Black,2011,19.63852412
+Utah,Black,2012,20.81654805
+Utah,Black,2013,21.04158338
+Utah,Black,2014,20.26416105
+Utah,Black,2015,20.05412021
+Utah,Black,2016,21.50394143
+Utah,Black,2017,25.70045625
+Utah,Black,2018,31.83906626
+Utah,Black,2019,34.03133947
+Vermont,Black,1999,2.766083968
+Vermont,Black,2000,4.244853282
+Vermont,Black,2001,4.68454079
+Vermont,Black,2002,4.754317674
+Vermont,Black,2003,4.910113837
+Vermont,Black,2004,5.047977411
+Vermont,Black,2005,5.074080115
+Vermont,Black,2006,5.066287898
+Vermont,Black,2007,5.207078288
+Vermont,Black,2008,5.592165082
+Vermont,Black,2009,6.086080024
+Vermont,Black,2010,6.338785812
+Vermont,Black,2011,5.942601116
+Vermont,Black,2012,5.431254921
+Vermont,Black,2013,5.304338865
+Vermont,Black,2014,5.644092914
+Vermont,Black,2015,5.861282435
+Vermont,Black,2016,5.639878573
+Vermont,Black,2017,5.17257309
+Vermont,Black,2018,5.220599284
+Vermont,Black,2019,6.017233618
+Virginia,Black,1999,26.53032064
+Virginia,Black,2000,20.8300903
+Virginia,Black,2001,19.54139839
+Virginia,Black,2002,21.78335754
+Virginia,Black,2003,24.95779893
+Virginia,Black,2004,27.45527014
+Virginia,Black,2005,29.09831728
+Virginia,Black,2006,29.78338928
+Virginia,Black,2007,29.87660996
+Virginia,Black,2008,29.65452011
+Virginia,Black,2009,30.45825502
+Virginia,Black,2010,32.43615859
+Virginia,Black,2011,35.17721651
+Virginia,Black,2012,39.56894429
+Virginia,Black,2013,46.86475361
+Virginia,Black,2014,56.32900076
+Virginia,Black,2015,61.94932777
+Virginia,Black,2016,61.88668621
+Virginia,Black,2017,58.71354384
+Virginia,Black,2018,58.93867031
+Virginia,Black,2019,62.79375682
+Washington,Black,1999,18.16448164
+Washington,Black,2000,15.39871838
+Washington,Black,2001,15.97966003
+Washington,Black,2002,19.9985623
+Washington,Black,2003,24.29520003
+Washington,Black,2004,26.98198993
+Washington,Black,2005,28.16083015
+Washington,Black,2006,28.13466422
+Washington,Black,2007,27.26019299
+Washington,Black,2008,25.9536271
+Washington,Black,2009,25.67450875
+Washington,Black,2010,26.50777295
+Washington,Black,2011,27.57441236
+Washington,Black,2012,27.24049168
+Washington,Black,2013,25.71522991
+Washington,Black,2014,24.42126786
+Washington,Black,2015,26.39396082
+Washington,Black,2016,32.49392607
+Washington,Black,2017,41.17097798
+Washington,Black,2018,46.62063574
+Washington,Black,2019,44.95351487
+West Census Region,Black,1999,29.0321281
+West Census Region,Black,2000,24.6603344
+West Census Region,Black,2001,26.67697261
+West Census Region,Black,2002,35.85295414
+West Census Region,Black,2003,47.53525615
+West Census Region,Black,2004,55.26664203
+West Census Region,Black,2005,56.72804507
+West Census Region,Black,2006,54.15193385
+West Census Region,Black,2007,49.72146574
+West Census Region,Black,2008,44.8534805
+West Census Region,Black,2009,43.00373642
+West Census Region,Black,2010,44.01477978
+West Census Region,Black,2011,46.31242546
+West Census Region,Black,2012,47.59852886
+West Census Region,Black,2013,48.43609605
+West Census Region,Black,2014,49.567761
+West Census Region,Black,2015,51.81102864
+West Census Region,Black,2016,55.11258938
+West Census Region,Black,2017,57.69634126
+West Census Region,Black,2018,56.73651648
+West Census Region,Black,2019,51.6083227
+West Virginia,Black,1999,26.76517459
+West Virginia,Black,2000,28.46933125
+West Virginia,Black,2001,30.13838475
+West Virginia,Black,2002,32.27649699
+West Virginia,Black,2003,34.47396433
+West Virginia,Black,2004,36.22305078
+West Virginia,Black,2005,36.74738432
+West Virginia,Black,2006,35.33761408
+West Virginia,Black,2007,33.3119824
+West Virginia,Black,2008,31.92984443
+West Virginia,Black,2009,32.73618936
+West Virginia,Black,2010,35.32190745
+West Virginia,Black,2011,38.35689884
+West Virginia,Black,2012,41.10816591
+West Virginia,Black,2013,44.60841859
+West Virginia,Black,2014,49.03029927
+West Virginia,Black,2015,52.00329822
+West Virginia,Black,2016,51.73282212
+West Virginia,Black,2017,48.87225939
+West Virginia,Black,2018,48.70880488
+West Virginia,Black,2019,53.12888739
+Wisconsin,Black,1999,19.20167417
+Wisconsin,Black,2000,17.02859133
+Wisconsin,Black,2001,18.94060783
+Wisconsin,Black,2002,25.98834752
+Wisconsin,Black,2003,33.82766558
+Wisconsin,Black,2004,39.67172054
+Wisconsin,Black,2005,43.29001201
+Wisconsin,Black,2006,44.05714947
+Wisconsin,Black,2007,42.83756446
+Wisconsin,Black,2008,40.70667218
+Wisconsin,Black,2009,39.69265375
+Wisconsin,Black,2010,39.60966854
+Wisconsin,Black,2011,39.22525902
+Wisconsin,Black,2012,37.38327993
+Wisconsin,Black,2013,34.46892969
+Wisconsin,Black,2014,31.53984171
+Wisconsin,Black,2015,30.84243549
+Wisconsin,Black,2016,32.8320625
+Wisconsin,Black,2017,37.03187922
+Wisconsin,Black,2018,40.84506799
+Wisconsin,Black,2019,39.78830023
+Wyoming,Black,1999,5.349388683
+Wyoming,Black,2000,6.019049703
+Wyoming,Black,2001,7.149494602
+Wyoming,Black,2002,9.509962876
+Wyoming,Black,2003,12.19563829
+Wyoming,Black,2004,14.08171534
+Wyoming,Black,2005,14.60473024
+Wyoming,Black,2006,13.85243182
+Wyoming,Black,2007,12.50231593
+Wyoming,Black,2008,11.17322036
+Wyoming,Black,2009,10.68476998
+Wyoming,Black,2010,11.01073747
+Wyoming,Black,2011,11.83533354
+Wyoming,Black,2012,12.53211372
+Wyoming,Black,2013,12.88993487
+Wyoming,Black,2014,12.89776128
+Wyoming,Black,2015,13.23556874
+Wyoming,Black,2016,14.36386553
+Wyoming,Black,2017,16.14910227
+Wyoming,Black,2018,17.0506564
+Wyoming,Black,2019,14.80040446
+Alabama,White,1999,9.720771342
+Alabama,White,2000,9.016812816
+Alabama,White,2001,9.301326078
+Alabama,White,2002,10.58613267
+Alabama,White,2003,11.95163154
+Alabama,White,2004,12.82494976
+Alabama,White,2005,13.16225065
+Alabama,White,2006,13.06757837
+Alabama,White,2007,12.74499746
+Alabama,White,2008,12.34070972
+Alabama,White,2009,12.36684533
+Alabama,White,2010,12.78642575
+Alabama,White,2011,13.37365724
+Alabama,White,2012,14.73335668
+Alabama,White,2013,17.45084171
+Alabama,White,2014,21.94776033
+Alabama,White,2015,28.61233601
+Alabama,White,2016,38.75915299
+Alabama,White,2017,49.79609647
+Alabama,White,2018,53.62364603
+Alabama,White,2019,47.10132852
+Alaska,White,1999,5.227503422
+Alaska,White,2000,5.686036622
+Alaska,White,2001,6.500066098
+Alaska,White,2002,7.934390276
+Alaska,White,2003,9.245246294
+Alaska,White,2004,10.05024219
+Alaska,White,2005,10.16034612
+Alaska,White,2006,9.471586738
+Alaska,White,2007,8.425199303
+Alaska,White,2008,7.407342615
+Alaska,White,2009,7.299391755
+Alaska,White,2010,8.162071015
+Alaska,White,2011,9.726912955
+Alaska,White,2012,10.85164472
+Alaska,White,2013,11.44880545
+Alaska,White,2014,11.58861975
+Alaska,White,2015,11.58518237
+Alaska,White,2016,11.59765339
+Alaska,White,2017,12.65843417
+Alaska,White,2018,17.02479081
+Alaska,White,2019,26.32333462
+Arizona,White,1999,7.492982168
+Arizona,White,2000,7.311673551
+Arizona,White,2001,7.574588312
+Arizona,White,2002,8.115354501
+Arizona,White,2003,8.672906212
+Arizona,White,2004,9.723570048
+Arizona,White,2005,11.51711592
+Arizona,White,2006,12.5840262
+Arizona,White,2007,12.42830106
+Arizona,White,2008,11.5110725
+Arizona,White,2009,12.04570434
+Arizona,White,2010,14.5778072
+Arizona,White,2011,19.00031776
+Arizona,White,2012,22.87455824
+Arizona,White,2013,25.74600503
+Arizona,White,2014,27.71549993
+Arizona,White,2015,29.47215571
+Arizona,White,2016,30.89680045
+Arizona,White,2017,31.12003953
+Arizona,White,2018,29.48118966
+Arizona,White,2019,25.43848347
+Arkansas,White,1999,14.66129652
+Arkansas,White,2000,13.6585494
+Arkansas,White,2001,14.08819732
+Arkansas,White,2002,15.95466363
+Arkansas,White,2003,18.23489163
+Arkansas,White,2004,20.49977817
+Arkansas,White,2005,22.93502266
+Arkansas,White,2006,26.07759126
+Arkansas,White,2007,30.48102274
+Arkansas,White,2008,36.09796603
+Arkansas,White,2009,39.22969544
+Arkansas,White,2010,38.11161215
+Arkansas,White,2011,33.89577572
+Arkansas,White,2012,33.86393704
+Arkansas,White,2013,39.37329054
+Arkansas,White,2014,49.1385277
+Arkansas,White,2015,53.93210065
+Arkansas,White,2016,51.79308967
+Arkansas,White,2017,46.50525283
+Arkansas,White,2018,44.81782287
+Arkansas,White,2019,45.13022528
+California,White,1999,7.851318418
+California,White,2000,8.074710917
+California,White,2001,10.22627687
+California,White,2002,15.86615927
+California,White,2003,22.47259982
+California,White,2004,25.95598485
+California,White,2005,24.91634599
+California,White,2006,22.40365343
+California,White,2007,20.05150241
+California,White,2008,17.96229009
+California,White,2009,16.88492943
+California,White,2010,16.84318105
+California,White,2011,17.35839994
+California,White,2012,17.84854442
+California,White,2013,18.51966361
+California,White,2014,19.08645999
+California,White,2015,18.93308836
+California,White,2016,18.23505078
+California,White,2017,17.47119673
+California,White,2018,17.23097642
+California,White,2019,16.65039853
+Colorado,White,1999,5.974581561
+Colorado,White,2000,8.480103978
+Colorado,White,2001,10.85068917
+Colorado,White,2002,12.5390456
+Colorado,White,2003,12.71107513
+Colorado,White,2004,11.67733329
+Colorado,White,2005,9.76320652
+Colorado,White,2006,8.139885568
+Colorado,White,2007,7.222231557
+Colorado,White,2008,6.941496367
+Colorado,White,2009,7.472273201
+Colorado,White,2010,9.006033943
+Colorado,White,2011,11.61365332
+Colorado,White,2012,14.69588167
+Colorado,White,2013,18.38520969
+Colorado,White,2014,21.94531705
+Colorado,White,2015,22.83266744
+Colorado,White,2016,20.8492133
+Colorado,White,2017,18.15250842
+Colorado,White,2018,17.09883591
+Colorado,White,2019,16.46761742
+Connecticut,White,1999,6.373744856
+Connecticut,White,2000,5.147845648
+Connecticut,White,2001,5.053693182
+Connecticut,White,2002,5.978362581
+Connecticut,White,2003,7.429250412
+Connecticut,White,2004,9.82635297
+Connecticut,White,2005,13.17651767
+Connecticut,White,2006,15.08781069
+Connecticut,White,2007,15.2633788
+Connecticut,White,2008,14.22749431
+Connecticut,White,2009,14.67490918
+Connecticut,White,2010,17.5395057
+Connecticut,White,2011,22.88879392
+Connecticut,White,2012,25.69090558
+Connecticut,White,2013,24.30186333
+Connecticut,White,2014,20.73732097
+Connecticut,White,2015,19.43524171
+Connecticut,White,2016,20.38458707
+Connecticut,White,2017,22.71797212
+Connecticut,White,2018,24.13666257
+Connecticut,White,2019,23.10629756
+Delaware,White,1999,5.494269245
+Delaware,White,2000,5.857451911
+Delaware,White,2001,6.300341035
+Delaware,White,2002,6.709321932
+Delaware,White,2003,7.026268344
+Delaware,White,2004,7.443581606
+Delaware,White,2005,8.103822307
+Delaware,White,2006,9.037684395
+Delaware,White,2007,10.26590447
+Delaware,White,2008,11.69534148
+Delaware,White,2009,12.91257188
+Delaware,White,2010,13.81044602
+Delaware,White,2011,14.31591485
+Delaware,White,2012,15.04152961
+Delaware,White,2013,16.09645863
+Delaware,White,2014,17.11823749
+Delaware,White,2015,17.87687672
+Delaware,White,2016,18.68727039
+Delaware,White,2017,19.36342972
+Delaware,White,2018,19.39460805
+Delaware,White,2019,17.7157975
+District of Columbia,White,1999,4.543841459
+District of Columbia,White,2000,4.074312299
+District of Columbia,White,2001,3.926911014
+District of Columbia,White,2002,4.181453536
+District of Columbia,White,2003,4.623916563
+District of Columbia,White,2004,5.135736825
+District of Columbia,White,2005,5.720776739
+District of Columbia,White,2006,6.292184485
+District of Columbia,White,2007,6.790601096
+District of Columbia,White,2008,7.130500341
+District of Columbia,White,2009,7.365996494
+District of Columbia,White,2010,7.485963954
+District of Columbia,White,2011,7.413884175
+District of Columbia,White,2012,7.526542181
+District of Columbia,White,2013,8.032270434
+District of Columbia,White,2014,8.825962275
+District of Columbia,White,2015,9.401444019
+District of Columbia,White,2016,9.63762624
+District of Columbia,White,2017,9.469338808
+District of Columbia,White,2018,9.314744609
+District of Columbia,White,2019,9.095107466
+Florida,White,1999,11.14899516
+Florida,White,2000,9.863378292
+Florida,White,2001,10.03040274
+Florida,White,2002,11.60850869
+Florida,White,2003,13.71620836
+Florida,White,2004,15.91914152
+Florida,White,2005,18.31541121
+Florida,White,2006,19.99588561
+Florida,White,2007,20.51360864
+Florida,White,2008,20.05096236
+Florida,White,2009,20.73983309
+Florida,White,2010,22.89971721
+Florida,White,2011,25.86270584
+Florida,White,2012,28.41278456
+Florida,White,2013,30.82754929
+Florida,White,2014,32.50152117
+Florida,White,2015,31.67436589
+Florida,White,2016,28.47652415
+Florida,White,2017,25.67341474
+Florida,White,2018,27.7415587
+Florida,White,2019,35.25361392
+Georgia,White,1999,11.69553506
+Georgia,White,2000,12.78248405
+Georgia,White,2001,13.38655896
+Georgia,White,2002,13.28583712
+Georgia,White,2003,12.83043127
+Georgia,White,2004,12.58867666
+Georgia,White,2005,12.70689866
+Georgia,White,2006,13.07112956
+Georgia,White,2007,13.68903814
+Georgia,White,2008,14.66497859
+Georgia,White,2009,17.12068565
+Georgia,White,2010,21.85205787
+Georgia,White,2011,29.31861922
+Georgia,White,2012,39.33078367
+Georgia,White,2013,53.50511268
+Georgia,White,2014,69.50366698
+Georgia,White,2015,72.67145604
+Georgia,White,2016,60.38955749
+Georgia,White,2017,45.27468604
+Georgia,White,2018,39.71296063
+Georgia,White,2019,40.27750267
+Hawaii,White,1999,12.21578254
+Hawaii,White,2000,13.75613395
+Hawaii,White,2001,15.62972061
+Hawaii,White,2002,18.96907192
+Hawaii,White,2003,22.03798205
+Hawaii,White,2004,24.05009883
+Hawaii,White,2005,25.10483998
+Hawaii,White,2006,24.60654052
+Hawaii,White,2007,22.65179606
+Hawaii,White,2008,19.64907128
+Hawaii,White,2009,18.02517977
+Hawaii,White,2010,18.04390436
+Hawaii,White,2011,19.21422909
+Hawaii,White,2012,20.76180086
+Hawaii,White,2013,23.03836413
+Hawaii,White,2014,25.37161351
+Hawaii,White,2015,25.33504566
+Hawaii,White,2016,22.94294717
+Hawaii,White,2017,20.14242425
+Hawaii,White,2018,19.14322084
+Hawaii,White,2019,18.68796075
+Idaho,White,1999,11.68586503
+Idaho,White,2000,8.476192735
+Idaho,White,2001,9.254983513
+Idaho,White,2002,15.18596617
+Idaho,White,2003,24.75962827
+Idaho,White,2004,33.08322996
+Idaho,White,2005,36.41847177
+Idaho,White,2006,34.77907132
+Idaho,White,2007,30.51268044
+Idaho,White,2008,25.57430051
+Idaho,White,2009,23.4397827
+Idaho,White,2010,23.67574174
+Idaho,White,2011,25.18818779
+Idaho,White,2012,27.64419171
+Idaho,White,2013,32.08244916
+Idaho,White,2014,37.88344368
+Idaho,White,2015,40.23710533
+Idaho,White,2016,38.33890491
+Idaho,White,2017,33.89452482
+Idaho,White,2018,29.417512
+Idaho,White,2019,23.80420442
+Illinois,White,1999,7.493324183
+Illinois,White,2000,6.900814141
+Illinois,White,2001,6.538800784
+Illinois,White,2002,6.320304915
+Illinois,White,2003,6.420705653
+Illinois,White,2004,7.732023399
+Illinois,White,2005,11.16723985
+Illinois,White,2006,15.17814832
+Illinois,White,2007,18.05267046
+Illinois,White,2008,18.86598471
+Illinois,White,2009,19.1740347
+Illinois,White,2010,19.68409404
+Illinois,White,2011,20.01439397
+Illinois,White,2012,19.90551721
+Illinois,White,2013,19.68802912
+Illinois,White,2014,19.45218019
+Illinois,White,2015,19.21629174
+Illinois,White,2016,19.10755415
+Illinois,White,2017,19.20154431
+Illinois,White,2018,19.6084352
+Illinois,White,2019,19.71054194
+Indiana,White,1999,10.3626285
+Indiana,White,2000,6.785565231
+Indiana,White,2001,5.79439798
+Indiana,White,2002,6.320092601
+Indiana,White,2003,6.970823181
+Indiana,White,2004,7.546986149
+Indiana,White,2005,8.280320377
+Indiana,White,2006,9.652239181
+Indiana,White,2007,12.36476602
+Indiana,White,2008,17.10549529
+Indiana,White,2009,23.25451188
+Indiana,White,2010,30.76358556
+Indiana,White,2011,38.64601846
+Indiana,White,2012,45.59129732
+Indiana,White,2013,51.63203431
+Indiana,White,2014,56.22417316
+Indiana,White,2015,57.50627399
+Indiana,White,2016,55.08006453
+Indiana,White,2017,50.50833088
+Indiana,White,2018,46.82703007
+Indiana,White,2019,43.1131948
+Iowa,White,1999,8.27137604
+Iowa,White,2000,5.72644597
+Iowa,White,2001,5.553615288
+Iowa,White,2002,7.338665981
+Iowa,White,2003,9.472462946
+Iowa,White,2004,10.96716183
+Iowa,White,2005,11.7776257
+Iowa,White,2006,12.31001217
+Iowa,White,2007,12.9843785
+Iowa,White,2008,13.79265419
+Iowa,White,2009,14.85620394
+Iowa,White,2010,16.35042109
+Iowa,White,2011,17.91470941
+Iowa,White,2012,19.60444663
+Iowa,White,2013,22.01084417
+Iowa,White,2014,25.10912155
+Iowa,White,2015,27.39449607
+Iowa,White,2016,28.51364134
+Iowa,White,2017,27.55878077
+Iowa,White,2018,23.72874255
+Iowa,White,2019,17.57180468
+Kansas,White,1999,11.37097557
+Kansas,White,2000,8.999823433
+Kansas,White,2001,7.832080278
+Kansas,White,2002,7.442919976
+Kansas,White,2003,7.662962963
+Kansas,White,2004,9.397933392
+Kansas,White,2005,13.85439204
+Kansas,White,2006,19.44281707
+Kansas,White,2007,24.36599409
+Kansas,White,2008,27.38777077
+Kansas,White,2009,29.27780536
+Kansas,White,2010,30.53473881
+Kansas,White,2011,30.52319564
+Kansas,White,2012,29.5093604
+Kansas,White,2013,28.19901742
+Kansas,White,2014,26.94650222
+Kansas,White,2015,26.0525467
+Kansas,White,2016,25.51825835
+Kansas,White,2017,25.90234984
+Kansas,White,2018,28.5713597
+Kansas,White,2019,33.34775988
+Kentucky,White,1999,11.90941421
+Kentucky,White,2000,9.375730596
+Kentucky,White,2001,9.126235308
+Kentucky,White,2002,10.72927445
+Kentucky,White,2003,13.02503406
+Kentucky,White,2004,15.33617732
+Kentucky,White,2005,17.70916828
+Kentucky,White,2006,19.82858867
+Kentucky,White,2007,21.57723878
+Kentucky,White,2008,22.8766894
+Kentucky,White,2009,23.88620833
+Kentucky,White,2010,24.34433831
+Kentucky,White,2011,23.91026034
+Kentucky,White,2012,24.30267435
+Kentucky,White,2013,26.30442931
+Kentucky,White,2014,30.09100384
+Kentucky,White,2015,35.47090942
+Kentucky,White,2016,42.82834794
+Kentucky,White,2017,49.09978847
+Kentucky,White,2018,49.51891781
+Kentucky,White,2019,43.52934607
+Louisiana,White,1999,10.97801841
+Louisiana,White,2000,9.689697479
+Louisiana,White,2001,10.0610999
+Louisiana,White,2002,12.64933762
+Louisiana,White,2003,15.78535081
+Louisiana,White,2004,17.31237994
+Louisiana,White,2005,16.63399226
+Louisiana,White,2006,15.46061081
+Louisiana,White,2007,14.65366004
+Louisiana,White,2008,14.40104361
+Louisiana,White,2009,15.65673073
+Louisiana,White,2010,18.84065646
+Louisiana,White,2011,23.97190576
+Louisiana,White,2012,30.03291153
+Louisiana,White,2013,37.47793208
+Louisiana,White,2014,45.60315686
+Louisiana,White,2015,50.94347584
+Louisiana,White,2016,52.2321796
+Louisiana,White,2017,48.73246929
+Louisiana,White,2018,41.9116607
+Louisiana,White,2019,32.15905296
+Maine,White,1999,4.896181493
+Maine,White,2000,3.943493393
+Maine,White,2001,3.685797147
+Maine,White,2002,3.908930551
+Maine,White,2003,4.227589288
+Maine,White,2004,4.861411047
+Maine,White,2005,5.728619122
+Maine,White,2006,6.288452959
+Maine,White,2007,6.832299519
+Maine,White,2008,7.508165062
+Maine,White,2009,8.466658259
+Maine,White,2010,9.864731697
+Maine,White,2011,11.73816339
+Maine,White,2012,14.12675274
+Maine,White,2013,17.34681175
+Maine,White,2014,20.99122954
+Maine,White,2015,22.86724722
+Maine,White,2016,22.40499945
+Maine,White,2017,20.05858136
+Maine,White,2018,16.84077315
+Maine,White,2019,12.90558023
+Maryland,White,1999,9.588809159
+Maryland,White,2000,11.09207138
+Maryland,White,2001,12.77136717
+Maryland,White,2002,14.63476339
+Maryland,White,2003,16.11894066
+Maryland,White,2004,16.98394876
+Maryland,White,2005,17.23846026
+Maryland,White,2006,17.97335613
+Maryland,White,2007,19.81256396
+Maryland,White,2008,22.83240902
+Maryland,White,2009,25.50196464
+Maryland,White,2010,27.00795173
+Maryland,White,2011,26.64313047
+Maryland,White,2012,24.99943352
+Maryland,White,2013,22.71537547
+Maryland,White,2014,20.49737544
+Maryland,White,2015,19.85079996
+Maryland,White,2016,20.73078207
+Maryland,White,2017,22.65032147
+Maryland,White,2018,25.54603286
+Maryland,White,2019,29.08815084
+Massachusetts,White,1999,3.685128006
+Massachusetts,White,2000,3.306043417
+Massachusetts,White,2001,3.512283018
+Massachusetts,White,2002,4.403623721
+Massachusetts,White,2003,5.478443856
+Massachusetts,White,2004,6.635184856
+Massachusetts,White,2005,7.420258277
+Massachusetts,White,2006,7.308367851
+Massachusetts,White,2007,6.941846427
+Massachusetts,White,2008,6.56481111
+Massachusetts,White,2009,6.255458705
+Massachusetts,White,2010,6.034108129
+Massachusetts,White,2011,5.983778703
+Massachusetts,White,2012,6.840540739
+Massachusetts,White,2013,9.192942407
+Massachusetts,White,2014,13.49207219
+Massachusetts,White,2015,18.00930038
+Massachusetts,White,2016,21.88530696
+Massachusetts,White,2017,23.23745441
+Massachusetts,White,2018,19.62915815
+Massachusetts,White,2019,12.51698799
+Michigan,White,1999,10.21561079
+Michigan,White,2000,6.399573572
+Michigan,White,2001,6.518393225
+Michigan,White,2002,10.44870652
+Michigan,White,2003,16.08535895
+Michigan,White,2004,19.92561981
+Michigan,White,2005,20.7422509
+Michigan,White,2006,21.27199631
+Michigan,White,2007,22.97456974
+Michigan,White,2008,25.5838261
+Michigan,White,2009,27.57458091
+Michigan,White,2010,28.76408885
+Michigan,White,2011,28.61717531
+Michigan,White,2012,27.82420266
+Michigan,White,2013,27.1916979
+Michigan,White,2014,27.01904595
+Michigan,White,2015,27.27016512
+Michigan,White,2016,27.88691893
+Michigan,White,2017,28.61920898
+Michigan,White,2018,29.59584483
+Michigan,White,2019,30.38155124
+Midwest Census Region,White,1999,9.332359863
+Midwest Census Region,White,2000,7.929353452
+Midwest Census Region,White,2001,7.694736818
+Midwest Census Region,White,2002,8.415456315
+Midwest Census Region,White,2003,9.506247992
+Midwest Census Region,White,2004,10.83245227
+Midwest Census Region,White,2005,12.53742808
+Midwest Census Region,White,2006,14.58721202
+Midwest Census Region,White,2007,17.09330897
+Midwest Census Region,White,2008,20.12416596
+Midwest Census Region,White,2009,22.93065991
+Midwest Census Region,White,2010,24.98141904
+Midwest Census Region,White,2011,25.9811579
+Midwest Census Region,White,2012,26.63046325
+Midwest Census Region,White,2013,27.21791192
+Midwest Census Region,White,2014,27.79161355
+Midwest Census Region,White,2015,28.16608825
+Midwest Census Region,White,2016,28.34942286
+Midwest Census Region,White,2017,28.32745882
+Midwest Census Region,White,2018,28.11890918
+Midwest Census Region,White,2019,27.28842957
+Minnesota,White,1999,5.683010526
+Minnesota,White,2000,4.560072618
+Minnesota,White,2001,4.031934937
+Minnesota,White,2002,3.890955392
+Minnesota,White,2003,3.876487896
+Minnesota,White,2004,4.285116139
+Minnesota,White,2005,5.372626011
+Minnesota,White,2006,6.803994968
+Minnesota,White,2007,8.476439156
+Minnesota,White,2008,10.32295021
+Minnesota,White,2009,12.37441771
+Minnesota,White,2010,14.77796196
+Minnesota,White,2011,16.9658415
+Minnesota,White,2012,17.63317043
+Minnesota,White,2013,16.87078955
+Minnesota,White,2014,15.72607497
+Minnesota,White,2015,16.22196848
+Minnesota,White,2016,18.64431671
+Minnesota,White,2017,21.3282083
+Minnesota,White,2018,20.38951471
+Minnesota,White,2019,15.95990285
+Mississippi,White,1999,11.95185202
+Mississippi,White,2000,12.48694816
+Mississippi,White,2001,13.56213741
+Mississippi,White,2002,15.25879103
+Mississippi,White,2003,16.56446641
+Mississippi,White,2004,16.91480323
+Mississippi,White,2005,16.3773082
+Mississippi,White,2006,16.46498245
+Mississippi,White,2007,18.01721449
+Mississippi,White,2008,21.37515938
+Mississippi,White,2009,24.8920388
+Mississippi,White,2010,27.38251046
+Mississippi,White,2011,27.94883499
+Mississippi,White,2012,28.36336273
+Mississippi,White,2013,29.44230801
+Mississippi,White,2014,31.25999818
+Mississippi,White,2015,33.85236451
+Mississippi,White,2016,37.31446887
+Mississippi,White,2017,39.97876384
+Mississippi,White,2018,40.23630022
+Mississippi,White,2019,37.41147663
+Missouri,White,1999,10.79218062
+Missouri,White,2000,10.09496862
+Missouri,White,2001,10.13299376
+Missouri,White,2002,10.75716396
+Missouri,White,2003,11.1069033
+Missouri,White,2004,11.82355929
+Missouri,White,2005,13.32410734
+Missouri,White,2006,14.8446568
+Missouri,White,2007,16.20715875
+Missouri,White,2008,17.38648851
+Missouri,White,2009,19.7252931
+Missouri,White,2010,24.31237315
+Missouri,White,2011,30.96968582
+Missouri,White,2012,35.89426542
+Missouri,White,2013,38.09356357
+Missouri,White,2014,37.99432833
+Missouri,White,2015,37.35261811
+Missouri,White,2016,36.27602882
+Missouri,White,2017,33.97972646
+Missouri,White,2018,29.94849147
+Missouri,White,2019,24.37044891
+Montana,White,1999,15.66452012
+Montana,White,2000,15.63366417
+Montana,White,2001,19.63305616
+Montana,White,2002,30.96124527
+Montana,White,2003,44.70315604
+Montana,White,2004,51.66356684
+Montana,White,2005,48.28845428
+Montana,White,2006,41.95441938
+Montana,White,2007,36.92971523
+Montana,White,2008,33.64635353
+Montana,White,2009,32.37202663
+Montana,White,2010,32.47607273
+Montana,White,2011,32.51958628
+Montana,White,2012,31.4432631
+Montana,White,2013,30.08888228
+Montana,White,2014,29.04020608
+Montana,White,2015,29.1019182
+Montana,White,2016,30.32757134
+Montana,White,2017,31.93566408
+Montana,White,2018,32.99862734
+Montana,White,2019,32.49842269
+National,White,1999,9.206409656
+National,White,2000,8.414643143
+National,White,2001,8.816738756
+National,White,2002,10.51569508
+National,White,2003,12.70087233
+National,White,2004,14.56315943
+National,White,2005,15.8848099
+National,White,2006,16.90471545
+National,White,2007,17.88357352
+National,White,2008,18.97405446
+National,White,2009,20.40980324
+National,White,2010,22.02935916
+National,White,2011,23.56932162
+National,White,2012,25.14991982
+National,White,2013,27.04220406
+National,White,2014,29.09011245
+National,White,2015,30.1970982
+National,White,2016,30.24331377
+National,White,2017,29.6749794
+National,White,2018,29.05452121
+National,White,2019,27.85633306
+Nebraska,White,1999,11.84616209
+Nebraska,White,2000,12.69038005
+Nebraska,White,2001,12.59423573
+Nebraska,White,2002,11.56043966
+Nebraska,White,2003,10.60023313
+Nebraska,White,2004,11.23448389
+Nebraska,White,2005,13.96445402
+Nebraska,White,2006,16.83911731
+Nebraska,White,2007,18.66424564
+Nebraska,White,2008,19.06052942
+Nebraska,White,2009,19.64964726
+Nebraska,White,2010,21.18053941
+Nebraska,White,2011,23.22428551
+Nebraska,White,2012,24.77615004
+Nebraska,White,2013,26.09934096
+Nebraska,White,2014,27.19725616
+Nebraska,White,2015,27.65019639
+Nebraska,White,2016,27.46132529
+Nebraska,White,2017,27.36563281
+Nebraska,White,2018,28.92752435
+Nebraska,White,2019,31.76222109
+Nevada,White,1999,6.111918452
+Nevada,White,2000,7.75739354
+Nevada,White,2001,9.847809912
+Nevada,White,2002,12.27248601
+Nevada,White,2003,13.99903392
+Nevada,White,2004,15.04004968
+Nevada,White,2005,15.44722381
+Nevada,White,2006,14.86788758
+Nevada,White,2007,13.7115164
+Nevada,White,2008,12.4326396
+Nevada,White,2009,12.10981201
+Nevada,White,2010,12.67867316
+Nevada,White,2011,13.55331985
+Nevada,White,2012,13.94476494
+Nevada,White,2013,14.09749506
+Nevada,White,2014,14.21271614
+Nevada,White,2015,14.59332194
+Nevada,White,2016,15.31215308
+Nevada,White,2017,16.69511083
+Nevada,White,2018,19.71248881
+Nevada,White,2019,24.36954597
+New Hampshire,White,1999,9.180134029
+New Hampshire,White,2000,11.41745979
+New Hampshire,White,2001,12.82762532
+New Hampshire,White,2002,12.47128858
+New Hampshire,White,2003,12.2314638
+New Hampshire,White,2004,14.89588136
+New Hampshire,White,2005,21.55164596
+New Hampshire,White,2006,27.16801314
+New Hampshire,White,2007,29.18938472
+New Hampshire,White,2008,27.45383275
+New Hampshire,White,2009,24.82044179
+New Hampshire,White,2010,22.22314382
+New Hampshire,White,2011,20.09946682
+New Hampshire,White,2012,20.44583534
+New Hampshire,White,2013,23.80266421
+New Hampshire,White,2014,29.22423225
+New Hampshire,White,2015,30.85708097
+New Hampshire,White,2016,27.95111569
+New Hampshire,White,2017,23.55393527
+New Hampshire,White,2018,20.8752832
+New Hampshire,White,2019,18.73579909
+New Jersey,White,1999,8.918164265
+New Jersey,White,2000,5.566996578
+New Jersey,White,2001,5.149079728
+New Jersey,White,2002,6.990627729
+New Jersey,White,2003,10.44163823
+New Jersey,White,2004,15.84922465
+New Jersey,White,2005,23.24003186
+New Jersey,White,2006,28.4768592
+New Jersey,White,2007,30.53740063
+New Jersey,White,2008,29.68990208
+New Jersey,White,2009,29.29952046
+New Jersey,White,2010,30.3205432
+New Jersey,White,2011,32.55661672
+New Jersey,White,2012,35.30463508
+New Jersey,White,2013,38.69784884
+New Jersey,White,2014,41.65064091
+New Jersey,White,2015,41.5109551
+New Jersey,White,2016,38.51405137
+New Jersey,White,2017,33.71396431
+New Jersey,White,2018,28.0613767
+New Jersey,White,2019,21.29889706
+New Mexico,White,1999,12.2506103
+New Mexico,White,2000,18.52648858
+New Mexico,White,2001,22.51433926
+New Mexico,White,2002,22.18809444
+New Mexico,White,2003,20.80027225
+New Mexico,White,2004,21.42549145
+New Mexico,White,2005,24.06189252
+New Mexico,White,2006,25.24786158
+New Mexico,White,2007,24.19621853
+New Mexico,White,2008,21.80182219
+New Mexico,White,2009,20.56519651
+New Mexico,White,2010,20.53435954
+New Mexico,White,2011,21.13564551
+New Mexico,White,2012,22.97542216
+New Mexico,White,2013,27.14554899
+New Mexico,White,2014,33.45969429
+New Mexico,White,2015,37.77581357
+New Mexico,White,2016,38.7194732
+New Mexico,White,2017,37.74703566
+New Mexico,White,2018,38.59634388
+New Mexico,White,2019,40.15179615
+New York,White,1999,9.094646432
+New York,White,2000,6.576122708
+New York,White,2001,7.438239536
+New York,White,2002,12.93776668
+New York,White,2003,20.31357407
+New York,White,2004,23.04174129
+New York,White,2005,18.4364412
+New York,White,2006,14.41244746
+New York,White,2007,13.68450896
+New York,White,2008,15.73810222
+New York,White,2009,17.89188712
+New York,White,2010,19.4149959
+New York,White,2011,20.21827445
+New York,White,2012,20.98765837
+New York,White,2013,21.9172246
+New York,White,2014,22.69258441
+New York,White,2015,22.8077826
+New York,White,2016,22.36459202
+New York,White,2017,22.31821368
+New York,White,2018,24.11274589
+New York,White,2019,27.16543973
+North Carolina,White,1999,6.878120539
+North Carolina,White,2000,6.798573157
+North Carolina,White,2001,7.102361651
+North Carolina,White,2002,7.700276964
+North Carolina,White,2003,8.306820421
+North Carolina,White,2004,8.91664716
+North Carolina,White,2005,9.584225148
+North Carolina,White,2006,10.23173598
+North Carolina,White,2007,10.91419736
+North Carolina,White,2008,11.64131473
+North Carolina,White,2009,12.20251508
+North Carolina,White,2010,12.42463339
+North Carolina,White,2011,12.35586053
+North Carolina,White,2012,13.72461301
+North Carolina,White,2013,17.50061816
+North Carolina,White,2014,23.67162184
+North Carolina,White,2015,27.91505015
+North Carolina,White,2016,28.51965573
+North Carolina,White,2017,26.85391785
+North Carolina,White,2018,26.73009744
+North Carolina,White,2019,27.61555205
+North Dakota,White,1999,11.74487021
+North Dakota,White,2000,14.62901707
+North Dakota,White,2001,15.66954811
+North Dakota,White,2002,14.41208955
+North Dakota,White,2003,12.58410827
+North Dakota,White,2004,12.27273698
+North Dakota,White,2005,13.6784224
+North Dakota,White,2006,15.65291691
+North Dakota,White,2007,17.95596304
+North Dakota,White,2008,20.41701772
+North Dakota,White,2009,22.35567792
+North Dakota,White,2010,23.57289432
+North Dakota,White,2011,23.35937346
+North Dakota,White,2012,22.12812482
+North Dakota,White,2013,20.86821947
+North Dakota,White,2014,20.11860284
+North Dakota,White,2015,19.96259148
+North Dakota,White,2016,20.27491267
+North Dakota,White,2017,20.90989694
+North Dakota,White,2018,21.83487971
+North Dakota,White,2019,22.20652621
+Northeast Census Region,White,1999,8.052035997
+Northeast Census Region,White,2000,6.439586571
+Northeast Census Region,White,2001,6.622394039
+Northeast Census Region,White,2002,8.816438895
+Northeast Census Region,White,2003,12.04075523
+Northeast Census Region,White,2004,14.77344348
+Northeast Census Region,White,2005,16.33618524
+Northeast Census Region,White,2006,17.21024573
+Northeast Census Region,White,2007,17.73565932
+Northeast Census Region,White,2008,17.9576481
+Northeast Census Region,White,2009,18.40207006
+Northeast Census Region,White,2010,19.17632503
+Northeast Census Region,White,2011,20.17133655
+Northeast Census Region,White,2012,21.39002073
+Northeast Census Region,White,2013,23.001739
+Northeast Census Region,White,2014,24.8083912
+Northeast Census Region,White,2015,25.77282183
+Northeast Census Region,White,2016,25.78524629
+Northeast Census Region,White,2017,25.21765932
+Northeast Census Region,White,2018,24.54827136
+Northeast Census Region,White,2019,23.33385589
+Ohio,White,1999,10.16283551
+Ohio,White,2000,10.68764751
+Ohio,White,2001,10.42749179
+Ohio,White,2002,9.293107694
+Ohio,White,2003,8.125728587
+Ohio,White,2004,8.096718618
+Ohio,White,2005,9.429870897
+Ohio,White,2006,12.15367234
+Ohio,White,2007,17.3051307
+Ohio,White,2008,26.29478427
+Ohio,White,2009,33.30412873
+Ohio,White,2010,33.55304132
+Ohio,White,2011,27.57086983
+Ohio,White,2012,23.29240639
+Ohio,White,2013,21.38056084
+Ohio,White,2014,21.38724343
+Ohio,White,2015,22.65619642
+Ohio,White,2016,25.27618201
+Ohio,White,2017,28.60714569
+Ohio,White,2018,31.52220923
+Ohio,White,2019,33.29871592
+Oklahoma,White,1999,13.98772578
+Oklahoma,White,2000,10.90307151
+Oklahoma,White,2001,11.12279161
+Oklahoma,White,2002,15.09994475
+Oklahoma,White,2003,21.30325225
+Oklahoma,White,2004,27.05171997
+Oklahoma,White,2005,30.86033729
+Oklahoma,White,2006,33.68137714
+Oklahoma,White,2007,36.55647148
+Oklahoma,White,2008,39.66978686
+Oklahoma,White,2009,42.02992554
+Oklahoma,White,2010,42.70512866
+Oklahoma,White,2011,40.68469961
+Oklahoma,White,2012,37.4516741
+Oklahoma,White,2013,34.08780151
+Oklahoma,White,2014,31.6817168
+Oklahoma,White,2015,32.81648787
+Oklahoma,White,2016,38.0359062
+Oklahoma,White,2017,44.01828159
+Oklahoma,White,2018,43.58711316
+Oklahoma,White,2019,35.9856068
+Oregon,White,1999,7.259551153
+Oregon,White,2000,7.777865799
+Oregon,White,2001,8.415432115
+Oregon,White,2002,9.243019824
+Oregon,White,2003,10.40744157
+Oregon,White,2004,12.67766567
+Oregon,White,2005,16.46759346
+Oregon,White,2006,18.4669781
+Oregon,White,2007,17.24438183
+Oregon,White,2008,14.16805749
+Oregon,White,2009,13.2317793
+Oregon,White,2010,14.55975038
+Oregon,White,2011,17.44614828
+Oregon,White,2012,18.99636836
+Oregon,White,2013,18.91086635
+Oregon,White,2014,17.9969918
+Oregon,White,2015,18.16422347
+Oregon,White,2016,19.66329364
+Oregon,White,2017,21.52276418
+Oregon,White,2018,21.60066859
+Oregon,White,2019,18.95657907
+Pennsylvania,White,1999,9.387235798
+Pennsylvania,White,2000,8.444122216
+Pennsylvania,White,2001,8.121194595
+Pennsylvania,White,2002,8.222370691
+Pennsylvania,White,2003,8.912884881
+Pennsylvania,White,2004,11.5021811
+Pennsylvania,White,2005,16.70852575
+Pennsylvania,White,2006,20.81399489
+Pennsylvania,White,2007,22.33045872
+Pennsylvania,White,2008,21.4898148
+Pennsylvania,White,2009,20.76755065
+Pennsylvania,White,2010,20.70612419
+Pennsylvania,White,2011,21.0805294
+Pennsylvania,White,2012,21.90425285
+Pennsylvania,White,2013,23.45969793
+Pennsylvania,White,2014,25.42525394
+Pennsylvania,White,2015,26.65605211
+Pennsylvania,White,2016,27.08668584
+Pennsylvania,White,2017,27.09560746
+Pennsylvania,White,2018,27.17089913
+Pennsylvania,White,2019,26.25933479
+Rhode Island,White,1999,7.047358233
+Rhode Island,White,2000,7.126392492
+Rhode Island,White,2001,7.719838322
+Rhode Island,White,2002,9.124783167
+Rhode Island,White,2003,10.29897251
+Rhode Island,White,2004,11.0771429
+Rhode Island,White,2005,10.85094327
+Rhode Island,White,2006,10.36601071
+Rhode Island,White,2007,10.94722235
+Rhode Island,White,2008,12.8956206
+Rhode Island,White,2009,15.22894004
+Rhode Island,White,2010,17.73100752
+Rhode Island,White,2011,20.06894498
+Rhode Island,White,2012,21.28928081
+Rhode Island,White,2013,21.2277215
+Rhode Island,White,2014,20.13154957
+Rhode Island,White,2015,18.99570689
+Rhode Island,White,2016,17.99874789
+Rhode Island,White,2017,17.94473272
+Rhode Island,White,2018,20.33690271
+Rhode Island,White,2019,25.60172279
+South Census Region,White,1999,10.43141799
+South Census Region,White,2000,9.88131065
+South Census Region,White,2001,10.28211283
+South Census Region,White,2002,11.629852
+South Census Region,White,2003,13.25032087
+South Census Region,White,2004,14.71116164
+South Census Region,White,2005,16.00139991
+South Census Region,White,2006,17.27271901
+South Census Region,White,2007,18.72288041
+South Census Region,White,2008,20.4555898
+South Census Region,White,2009,22.49650874
+South Census Region,White,2010,24.66789505
+South Census Region,White,2011,26.72292366
+South Census Region,White,2012,29.11825756
+South Census Region,White,2013,32.29129262
+South Census Region,White,2014,35.9554251
+South Census Region,White,2015,38.06286803
+South Census Region,White,2016,38.29635846
+South Census Region,White,2017,37.25393542
+South Census Region,White,2018,35.71811551
+South Census Region,White,2019,33.19898853
+South Carolina,White,1999,10.25570064
+South Carolina,White,2000,9.667371492
+South Carolina,White,2001,9.551779375
+South Carolina,White,2002,9.909316778
+South Carolina,White,2003,10.86356678
+South Carolina,White,2004,12.81780938
+South Carolina,White,2005,16.22242958
+South Carolina,White,2006,20.13039818
+South Carolina,White,2007,24.03386889
+South Carolina,White,2008,27.59322096
+South Carolina,White,2009,28.57002894
+South Carolina,White,2010,25.95781934
+South Carolina,White,2011,21.20970349
+South Carolina,White,2012,19.94165036
+South Carolina,White,2013,22.59900303
+South Carolina,White,2014,28.67611785
+South Carolina,White,2015,33.55028509
+South Carolina,White,2016,35.91573769
+South Carolina,White,2017,35.96474152
+South Carolina,White,2018,36.0476981
+South Carolina,White,2019,35.22936244
+South Dakota,White,1999,9.679820851
+South Dakota,White,2000,8.048043655
+South Dakota,White,2001,7.631534996
+South Dakota,White,2002,8.328633091
+South Dakota,White,2003,9.149383895
+South Dakota,White,2004,10.30444127
+South Dakota,White,2005,12.17912964
+South Dakota,White,2006,13.98117076
+South Dakota,White,2007,15.40834852
+South Dakota,White,2008,16.37086285
+South Dakota,White,2009,18.25364428
+South Dakota,White,2010,21.9556256
+South Dakota,White,2011,26.97162559
+South Dakota,White,2012,29.47022839
+South Dakota,White,2013,28.93779781
+South Dakota,White,2014,26.83076139
+South Dakota,White,2015,25.85805425
+South Dakota,White,2016,25.85541619
+South Dakota,White,2017,25.66368222
+South Dakota,White,2018,24.34553445
+South Dakota,White,2019,22.10933184
+Tennessee,White,1999,7.943167001
+Tennessee,White,2000,8.620616124
+Tennessee,White,2001,9.1506346
+Tennessee,White,2002,9.416794337
+Tennessee,White,2003,9.416147951
+Tennessee,White,2004,9.372359612
+Tennessee,White,2005,9.352473502
+Tennessee,White,2006,9.223354656
+Tennessee,White,2007,9.029206833
+Tennessee,White,2008,8.974797422
+Tennessee,White,2009,10.5218449
+Tennessee,White,2010,14.81634326
+Tennessee,White,2011,22.91346962
+Tennessee,White,2012,29.91116739
+Tennessee,White,2013,32.63465167
+Tennessee,White,2014,31.75133033
+Tennessee,White,2015,32.54128178
+Tennessee,White,2016,35.22264083
+Tennessee,White,2017,36.58149292
+Tennessee,White,2018,32.82648137
+Tennessee,White,2019,25.30206319
+Texas,White,1999,11.41601527
+Texas,White,2000,10.61778527
+Texas,White,2001,11.06687561
+Texas,White,2002,12.86050958
+Texas,White,2003,15.16460956
+Texas,White,2004,17.44631568
+Texas,White,2005,19.64874548
+Texas,White,2006,22.18580965
+Texas,White,2007,25.61579048
+Texas,White,2008,30.26880553
+Texas,White,2009,35.54967685
+Texas,White,2010,40.77304825
+Texas,White,2011,44.48977462
+Texas,White,2012,46.55490351
+Texas,White,2013,47.60404344
+Texas,White,2014,47.33606094
+Texas,White,2015,45.43056134
+Texas,White,2016,42.328403
+Texas,White,2017,38.39414679
+Texas,White,2018,34.58162841
+Texas,White,2019,29.5065684
+Utah,White,1999,7.723429393
+Utah,White,2000,9.721795686
+Utah,White,2001,10.65102653
+Utah,White,2002,10.25831609
+Utah,White,2003,10.01213424
+Utah,White,2004,11.33547727
+Utah,White,2005,14.7234355
+Utah,White,2006,17.12481121
+Utah,White,2007,16.81720807
+Utah,White,2008,14.50559161
+Utah,White,2009,13.5650273
+Utah,White,2010,14.27449024
+Utah,White,2011,16.23211722
+Utah,White,2012,18.82960156
+Utah,White,2013,22.53873224
+Utah,White,2014,26.49709794
+Utah,White,2015,26.8388297
+Utah,White,2016,23.45058705
+Utah,White,2017,20.38852098
+Utah,White,2018,22.34403884
+Utah,White,2019,29.43796363
+Vermont,White,1999,8.253803437
+Vermont,White,2000,5.92089752
+Vermont,White,2001,5.605853913
+Vermont,White,2002,7.012765528
+Vermont,White,2003,9.020363457
+Vermont,White,2004,11.22421664
+Vermont,White,2005,12.95433301
+Vermont,White,2006,14.035906
+Vermont,White,2007,15.86940123
+Vermont,White,2008,18.91106183
+Vermont,White,2009,21.11606259
+Vermont,White,2010,21.62159138
+Vermont,White,2011,20.65669601
+Vermont,White,2012,20.72194334
+Vermont,White,2013,22.37625241
+Vermont,White,2014,25.16351338
+Vermont,White,2015,27.02657548
+Vermont,White,2016,27.71080698
+Vermont,White,2017,27.13495044
+Vermont,White,2018,25.07555715
+Vermont,White,2019,20.85572408
+Virginia,White,1999,7.611841161
+Virginia,White,2000,7.060895982
+Virginia,White,2001,7.305956335
+Virginia,White,2002,8.32021117
+Virginia,White,2003,9.357267939
+Virginia,White,2004,10.01815549
+Virginia,White,2005,10.35802273
+Virginia,White,2006,10.63654962
+Virginia,White,2007,10.93002907
+Virginia,White,2008,11.15859905
+Virginia,White,2009,11.52798147
+Virginia,White,2010,12.12496893
+Virginia,White,2011,12.93164747
+Virginia,White,2012,14.7186238
+Virginia,White,2013,18.16463544
+Virginia,White,2014,23.49294027
+Virginia,White,2015,29.64679199
+Virginia,White,2016,36.44918091
+Virginia,White,2017,39.68288782
+Virginia,White,2018,33.77286245
+Virginia,White,2019,22.02127147
+Washington,White,1999,7.32168044
+Washington,White,2000,6.497220288
+Washington,White,2001,6.93919605
+Washington,White,2002,8.836361444
+Washington,White,2003,11.15086883
+Washington,White,2004,13.2643668
+Washington,White,2005,14.93480699
+Washington,White,2006,15.10565125
+Washington,White,2007,13.88221701
+Washington,White,2008,12.02825187
+Washington,White,2009,11.87555231
+Washington,White,2010,13.8090983
+Washington,White,2011,17.61880249
+Washington,White,2012,20.22004175
+Washington,White,2013,20.73100432
+Washington,White,2014,19.69138125
+Washington,White,2015,19.31827434
+Washington,White,2016,19.91410158
+Washington,White,2017,21.84551017
+Washington,White,2018,25.92099969
+Washington,White,2019,31.77875626
+West Census Region,White,1999,7.943429272
+West Census Region,White,2000,8.39926044
+West Census Region,White,2001,9.957365872
+West Census Region,White,2002,13.22642494
+West Census Region,White,2003,16.96950599
+West Census Region,White,2004,19.45370928
+West Census Region,White,2005,20.02955892
+West Census Region,White,2006,19.24336552
+West Census Region,White,2007,17.61465612
+West Census Region,White,2008,15.60495874
+West Census Region,White,2009,14.93387688
+West Census Region,White,2010,15.72513477
+West Census Region,White,2011,17.55805207
+West Census Region,White,2012,19.23397239
+West Census Region,White,2013,20.80378359
+West Census Region,White,2014,22.11646232
+West Census Region,White,2015,22.51187725
+West Census Region,White,2016,22.02834941
+West Census Region,White,2017,21.50938784
+West Census Region,White,2018,21.98279487
+West Census Region,White,2019,22.70857182
+West Virginia,White,1999,11.38906296
+West Virginia,White,2000,11.49746818
+West Virginia,White,2001,12.08432409
+West Virginia,White,2002,13.43457611
+West Virginia,White,2003,14.71242389
+West Virginia,White,2004,15.28584434
+West Virginia,White,2005,15.06282635
+West Virginia,White,2006,15.06576161
+West Virginia,White,2007,15.91105445
+West Virginia,White,2008,17.72173417
+West Virginia,White,2009,19.39194064
+West Virginia,White,2010,20.25021345
+West Virginia,White,2011,19.94224742
+West Virginia,White,2012,20.17600409
+West Virginia,White,2013,21.74442855
+West Virginia,White,2014,24.74896705
+West Virginia,White,2015,28.35558633
+West Virginia,White,2016,32.12237096
+West Virginia,White,2017,35.20438156
+West Virginia,White,2018,38.44836484
+West Virginia,White,2019,41.56685018
+Wisconsin,White,1999,8.268108897
+Wisconsin,White,2000,7.105431463
+Wisconsin,White,2001,7.781676362
+Wisconsin,White,2002,10.65019911
+Wisconsin,White,2003,13.92458202
+Wisconsin,White,2004,16.53826031
+Wisconsin,White,2005,18.39252922
+Wisconsin,White,2006,19.22080058
+Wisconsin,White,2007,19.17043608
+Wisconsin,White,2008,18.25944232
+Wisconsin,White,2009,17.88062501
+Wisconsin,White,2010,18.55645737
+Wisconsin,White,2011,19.89220977
+Wisconsin,White,2012,21.31837934
+Wisconsin,White,2013,23.17432081
+Wisconsin,White,2014,24.91248486
+Wisconsin,White,2015,24.35649278
+Wisconsin,White,2016,21.63583565
+Wisconsin,White,2017,18.82244391
+Wisconsin,White,2018,18.31425072
+Wisconsin,White,2019,19.4601688
+Wyoming,White,1999,15.70944153
+Wyoming,White,2000,13.48380162
+Wyoming,White,2001,13.92965772
+Wyoming,White,2002,17.62141857
+Wyoming,White,2003,22.85715081
+Wyoming,White,2004,28.54801692
+Wyoming,White,2005,34.09789667
+Wyoming,White,2006,36.70632669
+Wyoming,White,2007,36.35417921
+Wyoming,White,2008,34.1938044
+Wyoming,White,2009,32.18246424
+Wyoming,White,2010,29.942149
+Wyoming,White,2011,26.98322818
+Wyoming,White,2012,26.07127034
+Wyoming,White,2013,28.2215765
+Wyoming,White,2014,32.88799335
+Wyoming,White,2015,36.06115642
+Wyoming,White,2016,37.23609162
+Wyoming,White,2017,38.4068941
+Wyoming,White,2018,42.70822108
+Wyoming,White,2019,47.22150347

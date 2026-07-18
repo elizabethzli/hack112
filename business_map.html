@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_afee588a182bd23704c010632b90517b {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_afee588a182bd23704c010632b90517b" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_afee588a182bd23704c010632b90517b = L.map(
+                "map_afee588a182bd23704c010632b90517b",
+                {
+                    center: [1.497516, 103.824884],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_9c3ba48eb2dcddb499608bcff6f2ee97 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_9c3ba48eb2dcddb499608bcff6f2ee97.addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+            var marker_fe466c8d7beacb6caa88539a9a1cd9c7 = L.marker(
+                [1.497516, 103.824884],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_6af2cfe9624303d549394a7db90923c5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_24b4093f0c892c3fe128b7408c7689a4 = $(`<div id="html_24b4093f0c892c3fe128b7408c7689a4" style="width: 100.0%; height: 100.0%;">Doulath Catering, Permas Jaya, Masai, Johor 81750, Malaysia</div>`)[0];
+                popup_6af2cfe9624303d549394a7db90923c5.setContent(html_24b4093f0c892c3fe128b7408c7689a4);
+            
+        
+
+        marker_fe466c8d7beacb6caa88539a9a1cd9c7.bindPopup(popup_6af2cfe9624303d549394a7db90923c5)
+        ;
+
+        
+    
+    
+            var marker_605454619259c72ac6f48731ff47927c = L.marker(
+                [38.456657, 27.096877],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_7414980b8d044b2ac196180c7af98ddb = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a4eda2e161cbcf3184ad8dcc800e4cf3 = $(`<div id="html_a4eda2e161cbcf3184ad8dcc800e4cf3" style="width: 100.0%; height: 100.0%;">Doula Deniz Doğum ve Emzirme Danışmanlığı, Izmir, İzmir 35590, Türkiye</div>`)[0];
+                popup_7414980b8d044b2ac196180c7af98ddb.setContent(html_a4eda2e161cbcf3184ad8dcc800e4cf3);
+            
+        
+
+        marker_605454619259c72ac6f48731ff47927c.bindPopup(popup_7414980b8d044b2ac196180c7af98ddb)
+        ;
+
+        
+    
+    
+            var marker_bc918b7ae161b7c2540219f2c120e784 = L.marker(
+                [22.873371, 121.227619],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_8982c185b31a13f81966729027b4e7db = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_600c347bf74f95730cb90083bf67d9d3 = $(`<div id="html_600c347bf74f95730cb90083bf67d9d3" style="width: 100.0%; height: 100.0%;">都蘭村, 東河鄉, Taitung County, Taiwan</div>`)[0];
+                popup_8982c185b31a13f81966729027b4e7db.setContent(html_600c347bf74f95730cb90083bf67d9d3);
+            
+        
+
+        marker_bc918b7ae161b7c2540219f2c120e784.bindPopup(popup_8982c185b31a13f81966729027b4e7db)
+        ;
+
+        
+    
+    
+            var marker_0dcd46176843ca17860df40bd8c2c5c0 = L.marker(
+                [1.080834, 121.526736],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_04be904e359a720aaef5127e5b77b47a = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d644fbacf14a92f18d54536d2d9e7f02 = $(`<div id="html_d644fbacf14a92f18d54536d2d9e7f02" style="width: 100.0%; height: 100.0%;">Doulan, 94564, Bokat, Buol, Central Sulawesi, Indonesia</div>`)[0];
+                popup_04be904e359a720aaef5127e5b77b47a.setContent(html_d644fbacf14a92f18d54536d2d9e7f02);
+            
+        
+
+        marker_0dcd46176843ca17860df40bd8c2c5c0.bindPopup(popup_04be904e359a720aaef5127e5b77b47a)
+        ;
+
+        
+    
+    
+            var marker_49de3535d4550d8c0b91d3a0fbfd9da2 = L.marker(
+                [48.32319, 5.204985],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_a379f430127b449e37345a9c63dee50f = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_89a514c1f092de30e532f702124cfbcb = $(`<div id="html_89a514c1f092de30e532f702124cfbcb" style="width: 100.0%; height: 100.0%;">Doulaincourt-Saucourt, Haute-Marne, France</div>`)[0];
+                popup_a379f430127b449e37345a9c63dee50f.setContent(html_89a514c1f092de30e532f702124cfbcb);
+            
+        
+
+        marker_49de3535d4550d8c0b91d3a0fbfd9da2.bindPopup(popup_a379f430127b449e37345a9c63dee50f)
+        ;
+
+        
+    
+    
+            var marker_533b718581ca431b6a6ae53f73749313 = L.marker(
+                [17.00755, 77.562458],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_fceb674d917302e39cc5b50c179b3cae = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_d165df5e1964cab3356e35c305d5fd63 = $(`<div id="html_d165df5e1964cab3356e35c305d5fd63" style="width: 100.0%; height: 100.0%;">Doulathabad, Telangana, India</div>`)[0];
+                popup_fceb674d917302e39cc5b50c179b3cae.setContent(html_d165df5e1964cab3356e35c305d5fd63);
+            
+        
+
+        marker_533b718581ca431b6a6ae53f73749313.bindPopup(popup_fceb674d917302e39cc5b50c179b3cae)
+        ;
+
+        
+    
+    
+            var marker_299bd3de5ee8c588be504a78845bd4e4 = L.marker(
+                [4.814048, -6.426917],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_5f7582cec3d80188f4566159dd5e2f93 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c99891b1b9cf9313d15dbc70965b375d = $(`<div id="html_c99891b1b9cf9313d15dbc70965b375d" style="width: 100.0%; height: 100.0%;">Doulayéko, Bas-Sassandra, Côte d'Ivoire</div>`)[0];
+                popup_5f7582cec3d80188f4566159dd5e2f93.setContent(html_c99891b1b9cf9313d15dbc70965b375d);
+            
+        
+
+        marker_299bd3de5ee8c588be504a78845bd4e4.bindPopup(popup_5f7582cec3d80188f4566159dd5e2f93)
+        ;
+
+        
+    
+    
+            var marker_c400003a62bf9cd07659b246642d0561 = L.marker(
+                [27.070857, 93.988274],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_b40ef227e8bbc453a4efd3cf3e7ed090 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_502454959e3f8419ea2106b83fb307e2 = $(`<div id="html_502454959e3f8419ea2106b83fb307e2" style="width: 100.0%; height: 100.0%;">Doulatpur, Bihpuria, Lakhimpur, Assam, India</div>`)[0];
+                popup_b40ef227e8bbc453a4efd3cf3e7ed090.setContent(html_502454959e3f8419ea2106b83fb307e2);
+            
+        
+
+        marker_c400003a62bf9cd07659b246642d0561.bindPopup(popup_b40ef227e8bbc453a4efd3cf3e7ed090)
+        ;
+
+        
+    
+    
+            var marker_8a75d451ec6a0041064ca828c850886c = L.marker(
+                [20.639596, 86.193322],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_11757b74b24e1a79879b637da7272294 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_2249e45c5c1cc2e5ac4c0eb3968f901d = $(`<div id="html_2249e45c5c1cc2e5ac4c0eb3968f901d" style="width: 100.0%; height: 100.0%;">Doulatpur, Balichandrapur, Jajapur, Odisha, India</div>`)[0];
+                popup_11757b74b24e1a79879b637da7272294.setContent(html_2249e45c5c1cc2e5ac4c0eb3968f901d);
+            
+        
+
+        marker_8a75d451ec6a0041064ca828c850886c.bindPopup(popup_11757b74b24e1a79879b637da7272294)
+        ;
+
+        
+    
+    
+            var marker_21e1e23b75a6435baf55db6500bbd67e = L.marker(
+                [26.282197, 82.202307],
+                {}
+            ).addTo(map_afee588a182bd23704c010632b90517b);
+        
+    
+        var popup_9ce8d9a5b32a7866fabd4256b06ea9b8 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_002486dd100993bcb416f5a8db7a5399 = $(`<div id="html_002486dd100993bcb416f5a8db7a5399" style="width: 100.0%; height: 100.0%;">Doulatpur, Jaisinghpur, Sultanpur, Uttar Pradesh, India</div>`)[0];
+                popup_9ce8d9a5b32a7866fabd4256b06ea9b8.setContent(html_002486dd100993bcb416f5a8db7a5399);
+            
+        
+
+        marker_21e1e23b75a6435baf55db6500bbd67e.bindPopup(popup_9ce8d9a5b32a7866fabd4256b06ea9b8)
+        ;
+
+        
+    
+</script>
+</html>
